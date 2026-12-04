@@ -1,4 +1,4 @@
-<title>Wo ist der Bahnhof?</title>
+<title>Where is the station? Урок английского</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap">
@@ -589,6 +589,33 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important;scroll-behavior:auto!important}
 }
+
+/* ---- English version / Dias English ---- */
+.mega{font-size:clamp(50px,calc((100vw - 64px)/5.5),210px)}
+.wordmark{font-size:calc((100vw - 60px)/6.4)}
+.phone-v img{display:block;width:100%;height:auto;border-radius:32px;aspect-ratio:600/1200;object-fit:cover;object-position:top;background:#fff}
+.frame video{aspect-ratio:1100/688}
+.spot{left:63.6%;top:22%;width:27.4%;height:23%}
+.spot-lbl{left:auto;right:38.5%;top:29%}
+.qstage{font-size:clamp(28px,6.2vw,50px);min-height:3.4em}
+.qstage .tk.bad{background:var(--red);color:var(--white);text-decoration:line-through;text-decoration-thickness:.07em}
+.opt{line-height:1.2;padding:14px 12px}
+.author{display:grid;gap:28px;align-items:center}
+.apics{display:grid;grid-template-columns:1.05fr 1fr;gap:12px;align-items:end}
+.apics img{display:block;width:100%;height:auto;border-radius:var(--r-lg);object-fit:cover}
+.apics .a1{aspect-ratio:3/4}
+.apics .a2{aspect-ratio:4/3}
+.atext h2{margin:0 0 20px;font-weight:500;font-size:clamp(42px,11.5vw,88px);line-height:.95;letter-spacing:-.045em;text-wrap:balance}
+.atext blockquote{margin:0 0 16px;font-size:clamp(20px,4.6vw,28px);font-weight:500;line-height:1.25;letter-spacing:-.015em;text-wrap:pretty}
+.atext p{margin:0;color:rgba(255,255,255,.84);font-size:16px;max-width:52ch}
+.astats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.astats .stat{background:rgba(255,255,255,.1);border-radius:18px;padding:14px 14px 12px}
+.astats .stat b{color:var(--lime);font-size:clamp(28px,7vw,46px)}
+.astats .stat>span{color:rgba(255,255,255,.84)}
+@media (max-width:899px){.price-grid .plan.feat{order:-1}}
+@media (min-width:900px){.author{grid-template-columns:.95fr 1.05fr;gap:56px}}
+@media (hover:hover){.apics img{transition:transform .4s ease}.apics img:hover{transform:translateY(-4px)}.astats .stat{transition:background .25s}.astats .stat:hover{background:rgba(255,255,255,.16)}}
+@media (prefers-reduced-motion:reduce){.apics img,.astats .stat{transition:none}.apics img:hover{transform:none}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -610,51 +637,51 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
 <header class="hero" id="top">
   <div class="hero-card">
     <nav class="nav" aria-label="Навигация">
-      <a class="brand" href="#top"><svg aria-hidden="true"><use href="#i-mark"/></svg>Stellas</a>
+      <a class="brand" href="#top"><svg aria-hidden="true"><use href="#i-mark"/></svg>Dias English</a>
       <div class="nav-links">
-        <a href="#ask">Спросить</a><a href="#zum">zum / zur</a><a href="#richtung">Направления</a><a href="#route">Маршрут</a><a href="#quiz">Тест</a><a href="#faq">FAQ</a>
+        <a href="#ask">Спросить</a><a href="#zum">Вопрос в вопросе</a><a href="#richtung">Направления</a><a href="#route">Маршрут</a><a href="#quiz">Тест</a><a href="#faq">FAQ</a>
       </div>
-      <a class="btn blue sm" href="#stellas">Платформа</a>
+      <a class="btn blue sm" href="#course">Курс</a>
     </nav>
-    <p class="mega" aria-label="Wo ist der Bahnhof?">
-      <span class="ln"><span>Wo <span class="ti">ı</span>st der</span></span>
-      <span class="ln"><span>Bahnhof<span class="q">?</span></span></span>
+    <p class="mega" lang="en" aria-label="Where is the station?">
+      <span class="ln"><span>Where <span class="ti">ı</span>s the</span></span>
+      <span class="ln"><span>station<span class="q">?</span></span></span>
     </p>
   </div>
 
   <div class="hero-low">
     <svg class="hero-trail" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 270 C 70 270, 80 140, 170 170 S 320 60, 410 110"/></svg>
     <div class="post-wrap">
-      <span class="chipf b" style="top:9%;right:4%;animation-delay:1.4s,1.4s" aria-hidden="true">Wo?</span>
-      <span class="chipf w" style="top:30%;left:-2%;animation-delay:1.6s,.3s" aria-hidden="true">zum</span>
-      <span class="chipf l" style="top:44%;right:-4%;animation-delay:1.8s,.9s" aria-hidden="true">zur</span>
-      <span class="chipf k" style="top:66%;right:2%;animation-delay:2s,1.9s" aria-hidden="true">rechts →</span>
-      <span class="chipf w" style="top:80%;left:4%;animation-delay:2.2s,.6s" aria-hidden="true">geradeaus ↑</span>
-      <svg class="post" viewBox="0 0 320 430" role="img" aria-label="Уличный указатель: Bahnhof, Rathaus, Apotheke, links">
+      <span class="chipf b" style="top:9%;right:4%;animation-delay:1.4s,1.4s" aria-hidden="true">Where?</span>
+      <span class="chipf w" style="top:30%;left:-2%;animation-delay:1.6s,.3s" aria-hidden="true">to</span>
+      <span class="chipf l" style="top:44%;right:-4%;animation-delay:1.8s,.9s" aria-hidden="true">at</span>
+      <span class="chipf k" style="top:66%;right:2%;animation-delay:2s,1.9s" aria-hidden="true">right →</span>
+      <span class="chipf w" style="top:80%;left:4%;animation-delay:2.2s,.6s" aria-hidden="true">straight on ↑</span>
+      <svg class="post" viewBox="0 0 320 430" role="img" aria-label="Уличный указатель: Station, Museum, Pharmacy, left">
         <ellipse cx="160" cy="420" rx="74" ry="9" fill="rgba(0,0,0,.2)"/>
         <rect class="pole" x="152" y="40" width="16" height="382" rx="8" fill="#0A0A0A"/>
-        <g class="sign s1" style="transform-origin:160px 90px"><path d="M166 62H286L312 90L286 118H166Z" fill="#014CFF" stroke="#0A0A0A" stroke-width="3"/><text x="182" y="98" font-size="23" font-weight="600" fill="#fff" font-family="Urbanist, system-ui, sans-serif">Bahnhof</text></g>
-        <g class="sign s2" style="transform-origin:160px 158px"><path d="M154 130H34L8 158L34 186H154Z" fill="#fff" stroke="#0A0A0A" stroke-width="3"/><text x="140" y="166" text-anchor="end" font-size="23" font-weight="600" fill="#0A0A0A" font-family="Urbanist, system-ui, sans-serif">Rathaus</text></g>
-        <g class="sign s3" style="transform-origin:160px 226px"><path d="M166 198H292L318 226L292 254H166Z" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="3"/><text x="180" y="234" font-size="23" font-weight="600" fill="#0A0A0A" font-family="Urbanist, system-ui, sans-serif">Apotheke</text></g>
-        <g class="sign s4" style="transform-origin:160px 294px"><path d="M154 266H50L24 294L50 322H154Z" fill="#0A0A0A"/><text x="140" y="302" text-anchor="end" font-size="23" font-weight="600" fill="#B4EC5C" font-family="Urbanist, system-ui, sans-serif">links</text></g>
+        <g class="sign s1" style="transform-origin:160px 90px"><path d="M166 62H286L312 90L286 118H166Z" fill="#014CFF" stroke="#0A0A0A" stroke-width="3"/><text x="182" y="98" font-size="23" font-weight="600" fill="#fff" font-family="Urbanist, system-ui, sans-serif">Station</text></g>
+        <g class="sign s2" style="transform-origin:160px 158px"><path d="M154 130H34L8 158L34 186H154Z" fill="#fff" stroke="#0A0A0A" stroke-width="3"/><text x="140" y="166" text-anchor="end" font-size="23" font-weight="600" fill="#0A0A0A" font-family="Urbanist, system-ui, sans-serif">Museum</text></g>
+        <g class="sign s3" style="transform-origin:160px 226px"><path d="M166 198H292L318 226L292 254H166Z" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="3"/><text x="178" y="234" font-size="22" font-weight="600" fill="#0A0A0A" font-family="Urbanist, system-ui, sans-serif">Pharmacy</text></g>
+        <g class="sign s4" style="transform-origin:160px 294px"><path d="M154 266H50L24 294L50 322H154Z" fill="#0A0A0A"/><text x="140" y="302" text-anchor="end" font-size="23" font-weight="600" fill="#B4EC5C" font-family="Urbanist, system-ui, sans-serif">left</text></g>
         <circle class="cap" cx="160" cy="38" r="15" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="4"/>
       </svg>
     </div>
     <div class="hero-stat">
       <b>A1–A2</b>
-      <span>Уровень темы. Нужна с первого дня — в Германии, в Австрии, где угодно.</span>
+      <span>Уровень темы. Нужна с первого дня в любой стране, от Лондона до Рима.</span>
     </div>
     <div class="hero-pitch">
       <h1>Спрашивать дорогу и объяснять маршрут.</h1>
-      <p>По-немецки. С картой, анимацией и одним человеком, который однажды пошел не туда.</p>
+      <p>По-английски. С картой, анимацией и одним человеком, который свернул не туда.</p>
       <a class="btn lime" href="#story">Начать урок <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </header>
 
-<div class="marquee" aria-hidden="true">
-  <div class="mq"><span>geradeaus <i>↑</i> links <i>←</i> rechts <i>→</i> zurück <i>↓</i> an der Ampel <i>●</i> über die Brücke <i>~</i> durch den Park <i>✦</i> </span><span>geradeaus <i>↑</i> links <i>←</i> rechts <i>→</i> zurück <i>↓</i> an der Ampel <i>●</i> über die Brücke <i>~</i> durch den Park <i>✦</i> </span></div>
-  <div class="mq rev"><span><b>Wo ist der Bahnhof?</b><b>Wie komme ich zur Post?</b><b>Ist das weit?</b><b>Wie bitte?</b><b>Etwas langsamer, bitte.</b><b>Gibt es hier eine Apotheke?</b><b>Vielen Dank!</b></span><span><b>Wo ist der Bahnhof?</b><b>Wie komme ich zur Post?</b><b>Ist das weit?</b><b>Wie bitte?</b><b>Etwas langsamer, bitte.</b><b>Gibt es hier eine Apotheke?</b><b>Vielen Dank!</b></span></div>
+<div class="marquee" aria-hidden="true" lang="en">
+  <div class="mq"><span>straight on <i>↑</i> left <i>←</i> right <i>→</i> back <i>↓</i> at the lights <i>●</i> over the bridge <i>~</i> through the park <i>✦</i> </span><span>straight on <i>↑</i> left <i>←</i> right <i>→</i> back <i>↓</i> at the lights <i>●</i> over the bridge <i>~</i> through the park <i>✦</i> </span></div>
+  <div class="mq rev"><span><b>Where is the station?</b><b>How do I get to the post office?</b><b>Is it far?</b><b>Sorry?</b><b>A bit slower, please.</b><b>Is there a pharmacy near here?</b><b>Thanks a lot!</b></span><span><b>Where is the station?</b><b>How do I get to the post office?</b><b>Is it far?</b><b>Sorry?</b><b>A bit slower, please.</b><b>Is there a pharmacy near here?</b><b>Thanks a lot!</b></span></div>
 </div>
 
 <!-- ================= STORY ================= -->
@@ -673,41 +700,41 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
             <g class="pinhop"><path d="M150 96c-9 0-15 7-15 15 0 11 15 24 15 24s15-13 15-24c0-8-6-15-15-15z" fill="#014CFF"/><circle cx="150" cy="111" r="5" fill="#fff"/></g>
             <circle cx="60" cy="330" r="7" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="2.5"/>
           </svg>
-          <div class="toast"><b>Bahnhof</b>1,2 km · 15 Min. zu Fuß</div>
+          <div class="toast" lang="en"><b>Roma Termini</b>1.2 km · 15 min walk</div>
           <div class="dead">0%</div>
         </div>
       </div>
     </div>
     <div class="story-text">
-      <p class="lead">Я переехал в Австрию. В Австрии есть <em class="hl">вокзал</em>. Вокзал я искал <em class="hl scrib io">сорок минут<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 40 4, 90 19, 130 9 S 185 5, 197 12"/></svg></em>.</p>
+      <p class="lead">Я приехал учиться в Рим. В Риме есть вокзал <em class="hl">Termini</em>. Termini я искал <em class="hl scrib io">сорок минут<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 40 4, 90 19, 130 9 S 185 5, 197 12"/></svg></em>.</p>
       <div style="height:20px"></div>
-      <p>Не в Германию. В Австрию. Язык там тоже немецкий. Мне так сказали.</p>
-      <p>У меня был гугл-мапс. Гугл-мапс сел. Вместе с телефоном. В 8:15 утра, на перекрестке, с чемоданом.</p>
-      <p>Подхожу к мужику. Мужик в жилетке, с таксой. Говорю, экскузи. Он говорит, битте. Говорю, бахнхоф. Одно слово. Как пароль.</p>
-      <p>Мужик оживился. Мужик был рад помочь. Мужик объяснял минуты две. Показывал руками. Дергал таксу. Такса тоже что-то показывала.</p>
-      <p>Из всего я понял одно слово. Links. Думаю, блять, ну хоть что-то. Кивнул. Сказал данке. И уверенно пошел направо.</p>
-      <p class="punch">Вокзал я нашел. Поезд — нет.</p>
+      <p>В Риме говорят по-итальянски. Я по-итальянски не говорю. Зато по-английски говорят почти все. Мне так сказали.</p>
+      <p>У меня были карты в телефоне. Телефон сел. В 8:15 утра, на перекрестке, с чемоданом.</p>
+      <p>Подхожу к синьору. Синьор в пиджаке, с собачкой. Говорю: <span lang="en">Excuse me, how do I get to Termini?</span> Целым предложением. Горжусь собой.</p>
+      <p>Синьор оживился. Синьор был рад помочь. Синьор объяснял минуты две. По-английски, но быстро и с руками. Собачка тоже что-то показывала.</p>
+      <p>Из всего я понял <span lang="en">left</span> и <span lang="en">capito?</span> Сказал <span lang="en">yes, thank you</span>. И свернул налево на первой же улице. А надо было на второй.</p>
+      <p class="punch">Вокзал я нашел. Свой поезд — нет.</p>
       <div class="stats">
         <div class="stat"><b><span class="io" data-count="40">40</span><small>мин</small></b><span>искал вокзал</span></div>
-        <div class="stat"><b><span class="io" data-count="1">1</span><small>слово</small></b><span>понял из ответа</span></div>
-        <div class="stat"><b><span class="io" data-count="180">180</span>°</b><span>промахнулся с направлением</span></div>
+        <div class="stat"><b><span class="io" data-count="2">2</span><small>слова</small></b><span>понял из ответа</span></div>
+        <div class="stat"><b><span class="io" data-count="1">1</span><small>улица</small></b><span>не та: первая вместо второй</span></div>
       </div>
       <figure class="morning">
         <figcaption><b>Карта моего утра</b><span>Красный — это я. Зеленый — это вы после урока.</span></figcaption>
-        <svg viewBox="0 0 340 190" role="img" aria-label="Схема: вокзал налево от перекрестка, а я пошел направо">
+        <svg viewBox="0 0 340 190" role="img" aria-label="Схема: вокзал на второй улице налево, а я свернул на первую">
           <rect width="340" height="190" rx="16" fill="#F4F5F8"/>
-          <path d="M170 200V76M-10 76H350" stroke="#DCE1EA" stroke-width="22" fill="none"/>
-          <rect x="12" y="18" width="86" height="36" rx="9" fill="#014CFF"/><text x="55" y="41" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Bahnhof</text>
-          <circle cx="304" cy="36" r="17" fill="#FFE4E1"/><text x="304" y="42" text-anchor="middle" font-size="19" font-weight="800" fill="#FF5A4E">?</text>
-          <text x="92" y="108" font-size="12.5" font-weight="700" fill="#3F7F00">← links</text>
-          <text x="196" y="108" font-size="12.5" font-weight="700" fill="#FF5A4E">rechts →</text>
-          <path id="mgood" d="M170 176V76H72" fill="none" stroke="#8FCB3A" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
-          <path id="mbad" d="M170 176V76H288" fill="none" stroke="#FF5A4E" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+          <path d="M250 200V-10M-10 60H250M-10 132H250" stroke="#DCE1EA" stroke-width="22" fill="none"/>
+          <rect x="12" y="16" width="96" height="30" rx="9" fill="#014CFF"/><text x="60" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Termini</text>
+          <circle cx="30" cy="166" r="15" fill="#FFE4E1"/><text x="30" y="172" text-anchor="middle" font-size="18" font-weight="800" fill="#FF5A4E">?</text>
+          <text x="150" y="88" font-size="12.5" font-weight="700" fill="#3F7F00">← 2nd left</text>
+          <text x="150" y="160" font-size="12.5" font-weight="700" fill="#FF5A4E">← 1st left</text>
+          <path id="mgood" d="M250 182V60H70" fill="none" stroke="#8FCB3A" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+          <path id="mbad" d="M250 182V132H52" fill="none" stroke="#FF5A4E" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
           <g><circle r="12" fill="#FF5A4E" stroke="#0A0A0A" stroke-width="2.5"/><text y="4" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">я</text><animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.6;1" calcMode="linear"><mpath href="#mbad"/></animateMotion></g>
           <g><circle r="12" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="2.5"/><text y="4" text-anchor="middle" font-size="10" font-weight="800" fill="#0A0A0A">вы</text><animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.25;.8;1" calcMode="linear"><mpath href="#mgood"/></animateMotion></g>
         </svg>
       </figure>
-      <p class="after">Этот урок — чтобы у вас таких цифр не было. Спрашивать будем <b>целым предложением</b>. Понимать — <b>больше одного слова</b>. Links — это налево. Запомнили? Я — со второго раза.</p>
+      <p class="after">Этот урок — чтобы у вас таких цифр не было. Спрашивать будем <b>целым предложением</b>. Понимать — <b>весь ответ</b>, а не два слова. Second left — это вторая налево. Запомнили? Я — со второго раза.</p>
     </div>
   </div>
 </section>
@@ -717,81 +744,87 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="ask-h">Как спросить<span class="dot"></span></h2>
-    <p>Четыре вопроса. Хватит на любой город. От Вены и Берлина до деревни, где один светофор и тот на ремонте.</p>
+    <p>Четыре вопроса. Хватит на любой город. От Лондона и Рима до деревни, где один светофор, и тот на ремонте.</p>
   </div>
   <div class="cards four">
     <article class="card">
-      <div class="top"><span class="pill">Самый короткий</span><button class="say" data-say="Entschuldigung, wo ist der Bahnhof?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <p class="de">Entschuldigung, wo ist der Bahnhof?</p>
+      <div class="top"><span class="pill">Самый короткий</span><button class="say" data-say="Excuse me, where is the station?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <p class="de" lang="en">Excuse me, where is the station?</p>
       <p class="ru">Извините, где вокзал?</p>
-      <p class="card-note">Entschuldigung — обязательно. Без него это не вопрос. Это наезд.</p>
+      <p class="card-note">Excuse me — чтобы заговорить с незнакомым. Sorry — когда уже толкнули. Начать с Excuse me надежнее.</p>
       <div class="num">01.</div>
     </article>
     <article class="card feat">
-      <div class="top"><span class="pill">Самый нужный</span><button class="say" data-say="Wie komme ich zum Bahnhof?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <img src="media/street-wide.webp" alt="Улица в Берлине со входом в U-Bahn" width="574" height="276" loading="lazy">
-      <p class="de">Wie komme ich <span class="hl-b">zum</span> Bahnhof?</p>
-      <p class="ru">Как мне пройти к вокзалу?</p>
-      <p class="card-note">Буквально: как я приду к вокзалу. Тут спрятан zum. Про него ниже, он того стоит.</p>
+      <div class="top"><span class="pill">Самый нужный</span><button class="say" data-say="How do I get to the station?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <img src="media/rome-street.webp" alt="Диас на пешеходном переходе у Колизея в Риме" width="1000" height="480" loading="lazy">
+      <p class="de" lang="en">How do I get <span class="hl-b">to</span> the station?</p>
+      <p class="ru">Как мне добраться до вокзала?</p>
+      <p class="card-note">Буквально: как я попаду к вокзалу. get to — добраться до. Без to это уже другой глагол.</p>
       <div class="num">02.</div>
     </article>
     <article class="card">
-      <div class="top"><span class="pill">Если не уверен, что оно есть</span><button class="say" data-say="Gibt es hier in der Nähe eine Apotheke?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <p class="de">Gibt es hier in der Nähe <span class="hl-b">eine</span> Apotheke?</p>
+      <div class="top"><span class="pill">Если не уверен, что оно есть</span><button class="say" data-say="Is there a pharmacy near here?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <p class="de" lang="en">Is there <span class="hl-b">a</span> pharmacy near here?</p>
       <p class="ru">Здесь поблизости есть аптека?</p>
-      <p class="card-note">eine, а не die. Вам не нужна конкретная аптека. Вам нужна любая. Желательно открытая.</p>
+      <p class="card-note">a, а не the. Вам не нужна конкретная аптека. Вам нужна любая. Желательно открытая.</p>
       <div class="num">03.</div>
     </article>
     <article class="card">
-      <div class="top"><span class="pill">Главный вопрос</span><button class="say" data-say="Ist das weit von hier?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <p class="de">Ist das weit von hier?</p>
+      <div class="top"><span class="pill">Главный вопрос</span><button class="say" data-say="Is it far from here?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <p class="de" lang="en">Is it far from here?</p>
       <p class="ru">Это далеко отсюда?</p>
-      <p class="card-note">Немец ответит: nicht weit. Не верьте. Уточните: <b>Wie lange dauert das zu Fuß?</b> — сколько идти пешком.</p>
+      <p class="card-note">Вам ответят: not far. Не верьте. Уточните: <b lang="en">How long does it take on foot?</b> — сколько идти пешком.</p>
       <div class="num">04.</div>
     </article>
   </div>
   <div class="strip">
-    <button class="say" data-say="Könnten Sie mir bitte sagen, wo der Bahnhof ist?" aria-label="Послушать" style="background:var(--ink);color:var(--lime)"><svg><use href="#i-sound"/></svg></button>
-    <p><b>Вежливый апгрейд:</b> Könnten Sie mir bitte sagen, wo der Bahnhof <b>ist</b>? — ist уезжает в конец. Придаточное. Немцы так любят. Звучит как человек, который знает Konjunktiv. Вы теперь знаете.</p>
+    <button class="say" data-say="Could you tell me where the station is?" aria-label="Послушать" style="background:var(--ink);color:var(--lime)"><svg><use href="#i-sound"/></svg></button>
+    <p><b>Вежливый вариант:</b> <span lang="en">Could you tell me where the station <b>is</b>?</span> — is уезжает в конец. Звучит как человек, который сдавал IELTS. Почему так, разберем прямо сейчас.</p>
   </div>
 </section>
 
-<!-- ================= ZUM / ZUR ================= -->
+<!-- ================= INDIRECT QUESTION ================= -->
 <section class="panel" id="zum" aria-labelledby="zum-h">
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
-    <h2 id="zum-h">zum или zur<span class="dot"></span></h2>
-    <p>zu всегда тащит за собой Dativ. А немцы не любят лишние буквы. Поэтому склеивают. Смотрите по шагам.</p>
+    <h2 id="zum-h">Вопрос внутри вопроса<span class="dot"></span></h2>
+    <p>Could you tell me, do you know — это вежливое начало. После него вопрос перестает быть вопросом. Порядок слов становится обычным. Смотрите по шагам.</p>
   </div>
   <div class="zum-grid">
     <div class="box">
       <div class="tabs" role="tablist" aria-label="Пример">
-        <button class="tab" role="tab" aria-selected="true" data-z="m">der Bahnhof</button>
-        <button class="tab" role="tab" aria-selected="false" data-z="f">die Post</button>
-        <button class="tab" role="tab" aria-selected="false" data-z="n">das Rathaus</button>
-        <button class="tab" role="tab" aria-selected="false" data-z="p">die Toiletten</button>
+        <button class="tab" role="tab" aria-selected="true" data-z="m">the station</button>
+        <button class="tab" role="tab" aria-selected="false" data-z="f">the bus stop</button>
+        <button class="tab" role="tab" aria-selected="false" data-z="p">the toilets</button>
+        <button class="tab" role="tab" aria-selected="false" data-z="n">the museum</button>
       </div>
-      <p class="zstage merged" id="zstage" aria-live="polite">Wie komme ich <span class="glue"><span class="w-zu">zu</span><span class="gap"></span><span class="art"><span class="a-drop">de</span><span class="a-keep">m</span></span></span> <span class="noun">Bahnhof</span>?<span class="nobadge">не склеивается</span></p>
-      <div class="phases" aria-hidden="true"><span class="ph on">1. Nominativ</span><span class="ph on">2. Dativ</span><span class="ph on">3. Склейка</span></div>
-      <p class="zcap" id="zcap">zu + dem = zum. Две буквы исчезли. Никто не заметил.</p>
+      <div class="fstage qstage" id="qstage" lang="en" aria-live="polite">
+        <span class="tk" data-k="pre">Could you tell me</span>
+        <span class="tk" data-k="aux">does</span>
+        <span class="tk" data-k="wh">where</span>
+        <span class="tk" data-k="v">is</span>
+        <span class="tk" data-k="np">the station</span>
+      </div>
+      <div class="phases" aria-hidden="true"><span class="ph on">1. Прямой вопрос</span><span class="ph on">2. Вежливое начало</span><span class="ph on">3. Глагол в конец</span></div>
+      <p class="zcap" id="zcap">Готово: where the station is. Как в обычном предложении: The station is there.</p>
       <div class="ctrl">
         <button class="btn blue sm" id="zplay"><svg aria-hidden="true"><use href="#i-play"/></svg>Проиграть</button>
         <button class="btn ghost sm" id="zprev" aria-label="Шаг назад"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
         <button class="btn ghost sm" id="znext" aria-label="Шаг вперед"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
-        <button class="say" id="zsay" data-say="Wie komme ich zum Bahnhof?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button>
+        <button class="say" id="zsay" data-say="Could you tell me where the station is?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button>
       </div>
       <div class="formulas">
-        <div class="fm"><b>zu + dem = zum</b><span>der и das: zum Bahnhof, zum Rathaus</span></div>
-        <div class="fm"><b>zu + der = zur</b><span>die: zur Post, zur Apotheke</span></div>
-        <div class="fm no"><b>zun</b><span>Множественное: zu den Toiletten. Не клеится.</span></div>
+        <div class="fm"><b lang="en">where the station is</b><span>Сначала кто или что, потом глагол</span></div>
+        <div class="fm"><b lang="en">when the museum opens</b><span>does исчезает, к глаголу возвращается -s</span></div>
+        <div class="fm no"><b lang="en">where is the station</b><span>Внутри вопроса так не говорят</span></div>
       </div>
     </div>
     <div class="game" id="game">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h3>Потренируйтесь</h3><span class="score" id="gscore">0 / 8</span></div>
-      <p class="gq" id="gq">Wie komme ich <span class="blank">___</span> Apotheke?</p>
-      <p class="ghint" id="ghint">Подсказка: die Apotheke</p>
-      <div class="opts"><button class="opt" data-a="zum">zum</button><button class="opt" data-a="zur">zur</button></div>
-      <p class="gfb" id="gfb" aria-live="polite">Я сначала думал, zum и zur — это два разных слова. Как Zoom и Uber. Нет. Это zu, который съел артикль.</p>
+      <p class="gq" id="gq" lang="en">Could you tell me where <span class="blank">___</span>?</p>
+      <p class="ghint" id="ghint">Выберите порядок слов</p>
+      <div class="opts" lang="en"><button class="opt" data-i="0">the station is</button><button class="opt" data-i="1">is the station</button></div>
+      <p class="gfb" id="gfb" aria-live="polite"></p>
       <button class="btn lime sm" id="gnext" hidden>Дальше <svg aria-hidden="true"><use href="#i-right"/></svg></button>
     </div>
   </div>
@@ -802,46 +835,46 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="dir-h">Куда идти<span class="dot"></span></h2>
-    <p>Двенадцать слов. На них держится любой маршрут. Нажмите на карточку — услышите, как это звучит.</p>
+    <p>Двенадцать выражений. На них держится любой маршрут. Нажмите на карточку — услышите, как это звучит.</p>
   </div>
   <div class="compass-card">
     <div class="compass" aria-hidden="true">
       <svg viewBox="0 0 200 200">
         <circle cx="100" cy="100" r="96" fill="#F0F1F3"/>
         <circle class="ring-spin" cx="100" cy="100" r="82" fill="none" stroke="#014CFF" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 7"/>
-        <text x="100" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#5B6275">geradeaus</text>
-        <text x="186" y="104" text-anchor="end" font-size="11" font-weight="700" fill="#5B6275">rechts</text>
-        <text x="100" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#5B6275">zurück</text>
-        <text x="14" y="104" font-size="11" font-weight="700" fill="#5B6275">links</text>
+        <text x="100" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#5B6275">straight on</text>
+        <text x="186" y="104" text-anchor="end" font-size="11" font-weight="700" fill="#5B6275">right</text>
+        <text x="100" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#5B6275">back</text>
+        <text x="14" y="104" font-size="11" font-weight="700" fill="#5B6275">left</text>
         <g class="needle" id="needle" style="transform:rotate(-90deg)"><path d="M100 38 L117 104 H83 Z" fill="#014CFF"/><path d="M83 104 H117 L100 150 Z" fill="#0A0A0A" opacity=".18"/></g>
         <circle cx="100" cy="100" r="12" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="3"/>
       </svg>
     </div>
     <div class="compass-text">
-      <span class="count">КОМПАС</span>
-      <p class="cw" id="cw">links</p>
+      <span class="count">Компас</span>
+      <p class="cw" id="cw" lang="en">left</p>
       <p class="cr" id="cr">налево. Налево!</p>
       <p class="card-note">Нажмите на любую карточку — стрелка повернется, а слово прозвучит.</p>
     </div>
   </div>
   <div class="dir-grid io">
-    <button class="dcard" data-deg="0" data-say="geradeaus"><span class="ico"><svg viewBox="0 0 48 48"><g class="mv m-up"><path class="st" d="M24 40V10"/><path class="lm" d="M15 19l9-9 9 9"/></g></svg></span><b>geradeaus</b><small>прямо</small></button>
-    <button class="dcard" data-deg="-90" data-say="links"><span class="ico"><svg viewBox="0 0 48 48"><path class="st mv m-draw" d="M32 42V26c0-5-3-8-8-8H10"/><path class="lm" d="M17 11l-7 7 7 7"/></svg></span><b>links</b><small>налево. Налево!</small></button>
-    <button class="dcard" data-deg="90" data-say="rechts"><span class="ico"><svg viewBox="0 0 48 48"><path class="st mv m-draw" d="M16 42V26c0-5 3-8 8-8h14"/><path class="lm" d="M31 11l7 7-7 7"/></svg></span><b>rechts</b><small>направо</small></button>
-    <button class="dcard" data-deg="180" data-say="zurück"><span class="ico"><svg viewBox="0 0 48 48"><path class="st mv m-draw" d="M14 42V20a9 9 0 0 1 18 0v12"/><path class="lm" d="M25 26l7 7 7-7"/></svg></span><b>zurück</b><small>назад</small></button>
-    <button class="dcard" data-deg="0" data-say="bis zur Ampel"><span class="ico"><svg viewBox="0 0 48 48"><rect class="st" x="16" y="5" width="16" height="38" rx="6"/><circle class="mv m-light" cx="24" cy="14" r="4" fill="#FF5A4E"/><circle class="mv m-light d2" cx="24" cy="24" r="4" fill="#FFD23F"/><circle class="mv m-light d3" cx="24" cy="34" r="4" fill="#B4EC5C"/></svg></span><span class="case">bis zu + Dativ</span><b>bis zur Ampel</b><small>до светофора</small></button>
-    <button class="dcard" data-deg="0" data-say="an der Kreuzung"><span class="ico"><svg viewBox="0 0 48 48"><path class="st" d="M24 5v38M5 24h38"/><circle class="lf mv m-pulse" cx="24" cy="24" r="5"/></svg></span><span class="case">an + Dativ</span><b>an der Kreuzung</b><small>на перекрестке</small></button>
-    <button class="dcard" data-deg="-90" data-say="die erste Straße links"><span class="ico"><svg viewBox="0 0 48 48"><path class="st" d="M30 44V4M30 14H14"/><path class="lm mv m-draw" d="M30 32H10"/><circle class="lf" cx="38" cy="32" r="4"/></svg></span><b>die erste Straße links</b><small>первая улица налево</small></button>
-    <button class="dcard" data-deg="0" data-say="über die Brücke"><span class="ico"><svg viewBox="0 0 48 48"><path class="st" d="M5 28h38M8 28q16-18 32 0"/><g class="mv m-wave"><path class="lm" d="M6 38q4-4 8 0t8 0 8 0 8 0 8 0"/></g></svg></span><span class="case">über + Akkusativ</span><b>über die Brücke</b><small>через мост</small></button>
-    <button class="dcard" data-deg="0" data-say="durch den Park"><span class="ico"><svg viewBox="0 0 48 48"><g class="mv m-sway"><circle class="lf" cx="24" cy="18" r="11"/><path class="st" d="M24 28v14"/></g></svg></span><span class="case">durch + Akkusativ</span><b>durch den Park</b><small>через парк</small></button>
-    <button class="dcard" data-deg="90" data-say="gegenüber vom Supermarkt"><span class="ico"><svg viewBox="0 0 48 48"><rect class="st" x="4" y="14" width="12" height="20" rx="3"/><rect x="32" y="14" width="12" height="20" rx="3" class="lf"/><path class="lm mv m-lr" d="M20 24h8"/></svg></span><span class="case">+ Dativ</span><b>gegenüber</b><small>напротив</small></button>
-    <button class="dcard" data-deg="90" data-say="neben der Post"><span class="ico"><svg viewBox="0 0 48 48"><rect class="st" x="6" y="14" width="16" height="22" rx="3"/><rect class="lf mv m-pulse" x="26" y="18" width="16" height="18" rx="3"/></svg></span><span class="case">neben + Dativ</span><b>neben der Post</b><small>рядом с почтой</small></button>
-    <button class="dcard" data-deg="-45" data-say="an der Ecke"><span class="ico"><svg viewBox="0 0 48 48"><path class="st" d="M12 6v30h30"/><circle class="lf mv m-pulse" cx="12" cy="36" r="5"/></svg></span><span class="case">an + Dativ</span><b>an der Ecke</b><small>на углу</small></button>
+    <button class="dcard" data-deg="0" data-say="straight on"><span class="ico"><svg viewBox="0 0 48 48"><g class="mv m-up"><path class="st" d="M24 40V10"/><path class="lm" d="M15 19l9-9 9 9"/></g></svg></span><b lang="en">straight on</b><small>прямо</small></button>
+    <button class="dcard" data-deg="-90" data-say="left"><span class="ico"><svg viewBox="0 0 48 48"><path class="st mv m-draw" d="M32 42V26c0-5-3-8-8-8H10"/><path class="lm" d="M17 11l-7 7 7 7"/></svg></span><b lang="en">left</b><small>налево. Налево!</small></button>
+    <button class="dcard" data-deg="90" data-say="right"><span class="ico"><svg viewBox="0 0 48 48"><path class="st mv m-draw" d="M16 42V26c0-5 3-8 8-8h14"/><path class="lm" d="M31 11l7 7-7 7"/></svg></span><b lang="en">right</b><small>направо</small></button>
+    <button class="dcard" data-deg="180" data-say="go back"><span class="ico"><svg viewBox="0 0 48 48"><path class="st mv m-draw" d="M14 42V20a9 9 0 0 1 18 0v12"/><path class="lm" d="M25 26l7 7 7-7"/></svg></span><b lang="en">go back</b><small>назад</small></button>
+    <button class="dcard" data-deg="0" data-say="as far as the traffic lights"><span class="ico"><svg viewBox="0 0 48 48"><rect class="st" x="16" y="5" width="16" height="38" rx="6"/><circle class="mv m-light" cx="24" cy="14" r="4" fill="#FF5A4E"/><circle class="mv m-light d2" cx="24" cy="24" r="4" fill="#FFD23F"/><circle class="mv m-light d3" cx="24" cy="34" r="4" fill="#B4EC5C"/></svg></span><span class="case">as far as</span><b lang="en">as far as the lights</b><small>до светофора</small></button>
+    <button class="dcard" data-deg="0" data-say="at the crossroads"><span class="ico"><svg viewBox="0 0 48 48"><path class="st" d="M24 5v38M5 24h38"/><circle class="lf mv m-pulse" cx="24" cy="24" r="5"/></svg></span><span class="case">at — точка</span><b lang="en">at the crossroads</b><small>на перекрестке</small></button>
+    <button class="dcard" data-deg="-90" data-say="the first left"><span class="ico"><svg viewBox="0 0 48 48"><path class="st" d="M30 44V4M30 14H14"/><path class="lm mv m-draw" d="M30 32H10"/><circle class="lf" cx="38" cy="32" r="4"/></svg></span><b lang="en">the first left</b><small>первый поворот налево</small></button>
+    <button class="dcard" data-deg="0" data-say="over the bridge"><span class="ico"><svg viewBox="0 0 48 48"><path class="st" d="M5 28h38M8 28q16-18 32 0"/><g class="mv m-wave"><path class="lm" d="M6 38q4-4 8 0t8 0 8 0 8 0 8 0"/></g></svg></span><span class="case">over — поверх</span><b lang="en">over the bridge</b><small>через мост</small></button>
+    <button class="dcard" data-deg="0" data-say="through the park"><span class="ico"><svg viewBox="0 0 48 48"><g class="mv m-sway"><circle class="lf" cx="24" cy="18" r="11"/><path class="st" d="M24 28v14"/></g></svg></span><span class="case">through — сквозь</span><b lang="en">through the park</b><small>через парк</small></button>
+    <button class="dcard" data-deg="90" data-say="opposite the supermarket"><span class="ico"><svg viewBox="0 0 48 48"><rect class="st" x="4" y="14" width="12" height="20" rx="3"/><rect x="32" y="14" width="12" height="20" rx="3" class="lf"/><path class="lm mv m-lr" d="M20 24h8"/></svg></span><span class="case">без предлога</span><b lang="en">opposite</b><small>напротив</small></button>
+    <button class="dcard" data-deg="90" data-say="next to the post office"><span class="ico"><svg viewBox="0 0 48 48"><rect class="st" x="6" y="14" width="16" height="22" rx="3"/><rect class="lf mv m-pulse" x="26" y="18" width="16" height="18" rx="3"/></svg></span><span class="case">next to</span><b lang="en">next to the post office</b><small>рядом с почтой</small></button>
+    <button class="dcard" data-deg="-45" data-say="on the corner"><span class="ico"><svg viewBox="0 0 48 48"><path class="st" d="M12 6v30h30"/><circle class="lf mv m-pulse" cx="12" cy="36" r="5"/></svg></span><span class="case">on</span><b lang="en">on the corner</b><small>на углу</small></button>
   </div>
   <div class="cases">
-    <div class="case-card"><h3>Стоите где-то → Dativ</h3><p><code>an der Ampel</code>, <code>an der Ecke</code>, <code>neben der Post</code>. Вопрос «где?». Отвечает Dativ.</p></div>
-    <div class="case-card"><h3>Идете сквозь или через → Akkusativ</h3><p><code>durch den Park</code>, <code>über die Brücke</code>, <code>über die Straße</code>. durch вообще не спрашивает. Всегда Akkusativ.</p></div>
-    <div class="case-card"><h3>До какой-то точки → bis zu</h3><p><code>bis zur Ampel</code>, <code>bis zum Marktplatz</code>. Опять zu. Опять склейка. Вы уже умеете.</p></div>
+    <div class="case-card"><h3>Точка на маршруте → at</h3><p><code>at the lights</code>, <code>at the crossroads</code>, <code>at the end of the street</code>. Там, где что-то происходит: поворот, остановка.</p></div>
+    <div class="case-card"><h3>Сквозь или поверх → through, over, across</h3><p><code>through the park</code>, <code>over the bridge</code>, <code>across the street</code>. through — внутри, over — сверху, across — с одной стороны на другую.</p></div>
+    <div class="case-card"><h3>Сторона или улица → on</h3><p><code>on the left</code>, <code>on your right</code>, <code>on Via Nazionale</code>. Не at the left. Сторона всегда on.</p></div>
   </div>
 </section>
 
@@ -850,39 +883,39 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="imp-h">Как объяснить<span class="dot"></span></h2>
-    <p>Объяснять маршрут — значит командовать. Вежливо. Глагол вперед, Sie сразу за ним. И одна приставка, которая сбегает.</p>
+    <p>Объяснять маршрут — значит командовать. Вежливо. В английском это просто: глагол без to и без you. Дальше — куда, потом где.</p>
   </div>
   <div class="imp-grid">
     <div class="box">
       <span class="fcount" id="fcount">ШАГ 4 / 5</span>
-      <div class="fstage" id="fstage" aria-live="polite">
-        <span class="tk v" data-k="verb">Biegen</span>
-        <span class="tk" data-k="sie">Sie</span>
-        <span class="tk" data-k="where">an der Ampel</span>
-        <span class="tk" data-k="dir">links</span>
-        <span class="tk pre" data-k="ab">ab.</span>
+      <div class="fstage" id="fstage" lang="en" aria-live="polite">
+        <span class="tk gone" data-k="then">Then</span>
+        <span class="tk gone" data-k="to">to</span>
+        <span class="tk v" data-k="verb">Turn</span>
+        <span class="tk" data-k="dir">left</span>
+        <span class="tk" data-k="where">at the lights.</span>
       </div>
-      <p class="fcap" id="fcap">Между глаголом и ab — всё остальное: где и куда. Готово. Вы только что объяснили дорогу.</p>
+      <p class="fcap" id="fcap">Где — после куда. Готово. Вы только что объяснили дорогу.</p>
       <div class="ctrl">
         <button class="btn blue sm" id="fplay"><svg aria-hidden="true"><use href="#i-play"/></svg>Разобрать с нуля</button>
         <button class="btn ghost sm" id="fprev" aria-label="Шаг назад"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
         <button class="btn ghost sm" id="fnext" aria-label="Шаг вперед"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
-        <button class="say" id="fsay" data-say="Biegen Sie an der Ampel links ab." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button>
+        <button class="say" id="fsay" data-say="Turn left at the lights." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button>
       </div>
     </div>
     <div class="box">
-      <div class="seg" role="group" aria-label="Форма обращения">
-        <button aria-pressed="true" data-form="sie">Sie · вежливо</button>
-        <button aria-pressed="false" data-form="du">du · своим</button>
+      <div class="seg" role="group" aria-label="Как сказать">
+        <button aria-pressed="true" data-form="sie">Turn · коротко</button>
+        <button aria-pressed="false" data-form="du">You turn · мягче</button>
       </div>
       <ul class="plist" id="plist">
-        <li data-sie="&lt;i&gt;Gehen&lt;/i&gt; Sie geradeaus.|Gehen Sie geradeaus." data-du="&lt;i&gt;Geh&lt;/i&gt; geradeaus.|Geh geradeaus." data-ru="Идите прямо."><div><div class="de"><i>Gehen</i> Sie geradeaus.</div><div class="ru">Идите прямо.</div></div><button class="say" data-say="Gehen Sie geradeaus." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
-        <li data-sie="&lt;i&gt;Biegen&lt;/i&gt; Sie links &lt;u&gt;ab&lt;/u&gt;.|Biegen Sie links ab." data-du="&lt;i&gt;Bieg&lt;/i&gt; links &lt;u&gt;ab&lt;/u&gt;.|Bieg links ab." data-ru="Сверните налево."><div><div class="de"><i>Biegen</i> Sie links <u>ab</u>.</div><div class="ru">Сверните налево.</div></div><button class="say" data-say="Biegen Sie links ab." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
-        <li data-sie="&lt;i&gt;Nehmen&lt;/i&gt; Sie die zweite Straße rechts.|Nehmen Sie die zweite Straße rechts." data-du="&lt;i&gt;Nimm&lt;/i&gt; die zweite Straße rechts.|Nimm die zweite Straße rechts." data-ru="Вторая улица направо."><div><div class="de"><i>Nehmen</i> Sie die zweite Straße rechts.</div><div class="ru">Вторая улица направо.</div></div><button class="say" data-say="Nehmen Sie die zweite Straße rechts." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
-        <li data-sie="&lt;i&gt;Fahren&lt;/i&gt; Sie mit der U2 bis zum Marktplatz.|Fahren Sie mit der U2 bis zum Marktplatz." data-du="&lt;i&gt;Fahr&lt;/i&gt; mit der U2 bis zum Marktplatz.|Fahr mit der U2 bis zum Marktplatz." data-ru="Езжайте на U2 до рыночной площади."><div><div class="de"><i>Fahren</i> Sie mit der U2 bis zum Marktplatz.</div><div class="ru">Езжайте на U2 до рыночной площади.</div></div><button class="say" data-say="Fahren Sie mit der U2 bis zum Marktplatz." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
-        <li data-sie="&lt;i&gt;Überqueren&lt;/i&gt; Sie die Straße.|Überqueren Sie die Straße." data-du="&lt;i&gt;Überquer&lt;/i&gt; die Straße.|Überquer die Straße." data-ru="Перейдите улицу."><div><div class="de"><i>Überqueren</i> Sie die Straße.</div><div class="ru">Перейдите улицу.</div></div><button class="say" data-say="Überqueren Sie die Straße." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
+        <li data-sie="&lt;i&gt;Go&lt;/i&gt; straight on.|Go straight on." data-du="You &lt;i&gt;go&lt;/i&gt; straight on.|You go straight on."><div><div class="de" lang="en"><i>Go</i> straight on.</div><div class="ru">Идите прямо.</div></div><button class="say" data-say="Go straight on." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
+        <li data-sie="&lt;i&gt;Turn&lt;/i&gt; left.|Turn left." data-du="You &lt;i&gt;turn&lt;/i&gt; left.|You turn left."><div><div class="de" lang="en"><i>Turn</i> left.</div><div class="ru">Сверните налево.</div></div><button class="say" data-say="Turn left." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
+        <li data-sie="&lt;i&gt;Take&lt;/i&gt; the second right.|Take the second right." data-du="You &lt;i&gt;take&lt;/i&gt; the second right.|You take the second right."><div><div class="de" lang="en"><i>Take</i> the second right.</div><div class="ru">Вторая улица направо.</div></div><button class="say" data-say="Take the second right." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
+        <li data-sie="&lt;i&gt;Take&lt;/i&gt; the 64 bus to Termini.|Take the sixty-four bus to Termini." data-du="You &lt;i&gt;take&lt;/i&gt; the 64 bus to Termini.|You take the sixty-four bus to Termini."><div><div class="de" lang="en"><i>Take</i> the 64 bus to Termini.</div><div class="ru">Садитесь на 64-й автобус до Термини.</div></div><button class="say" data-say="Take the sixty-four bus to Termini." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
+        <li data-sie="&lt;i&gt;Cross&lt;/i&gt; the street.|Cross the street." data-du="You &lt;i&gt;cross&lt;/i&gt; the street.|You cross the street."><div><div class="de" lang="en"><i>Cross</i> the street.</div><div class="ru">Перейдите улицу.</div></div><button class="say" data-say="Cross the street." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></li>
       </ul>
-      <p class="card-note" style="margin:14px 0 0">nehmen в du-форме — nimm. Не nehm. Немцы решили, что так красивее. Спорить с ними я пробовал. Не советую.</p>
+      <p class="card-note" style="margin:14px 0 0">В <span lang="en">take the second right</span> нет слова street. Его просто проглатывают. Second right, first left — так короче, и так говорят.</p>
     </div>
   </div>
 </section>
@@ -892,11 +925,11 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="route-h">Маршрут<span class="dot"></span></h2>
-    <p>Вы спросили. Вам объяснили. Теперь пройдем это вместе. По шагам. Налево — это налево.</p>
+    <p>Вы спросили. Вам объяснили. Теперь пройдем это вместе. По шагам. Вторая — это вторая.</p>
   </div>
   <div class="route-grid">
     <div class="map-card" style="background:var(--paper)">
-      <svg class="map" id="map" viewBox="0 0 360 460" role="img" aria-label="Схема маршрута от точки «Sie sind hier» до вокзала">
+      <svg class="map" id="map" viewBox="0 0 360 460" role="img" aria-label="Схема маршрута от точки «You are here» до вокзала">
         <rect width="360" height="460" rx="16" fill="#F7F8FA"/>
         <g stroke="#DCE1EA" stroke-width="20" stroke-linecap="round" fill="none">
           <path d="M180 470V130"/><path d="M-10 330H370"/><path d="M120 470V252"/><path d="M60 470V246"/>
@@ -904,24 +937,24 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
         </g>
         <rect x="0" y="84" width="360" height="30" fill="#014CFF" opacity=".16"/>
         <path d="M10 99q10-6 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0" stroke="#014CFF" stroke-opacity=".35" stroke-width="2" fill="none"/>
-        <text x="16" y="79" font-size="11" font-weight="600" fill="#014CFF" opacity=".7">Fluss</text>
-        <g id="lm-bridge"><rect x="236" y="78" width="28" height="42" rx="4" fill="#fff" stroke="#0A0A0A" stroke-width="2.5"/><path d="M236 88h28M236 110h28" stroke="#0A0A0A" stroke-width="1.5"/><circle class="lm-ring" cx="250" cy="99" r="28"/><text x="272" y="124" font-size="11" font-weight="600" fill="#0A0A0A">Brücke</text></g>
+        <text x="16" y="79" font-size="11" font-weight="600" fill="#014CFF" opacity=".7">River</text>
+        <g id="lm-bridge"><rect x="236" y="78" width="28" height="42" rx="4" fill="#fff" stroke="#0A0A0A" stroke-width="2.5"/><path d="M236 88h28M236 110h28" stroke="#0A0A0A" stroke-width="1.5"/><circle class="lm-ring" cx="250" cy="99" r="28"/><text x="272" y="124" font-size="11" font-weight="600" fill="#0A0A0A">Bridge</text></g>
         <g id="lm-park"><rect x="28" y="150" width="138" height="92" rx="16" fill="#B4EC5C" opacity=".55"/><circle cx="48" cy="170" r="9" fill="#8FCB3A"/><circle cx="140" cy="222" r="10" fill="#8FCB3A"/><circle cx="130" cy="168" r="7" fill="#8FCB3A"/><circle cx="46" cy="222" r="7" fill="#8FCB3A"/><path d="M60 242L155 146" stroke="#fff" stroke-width="7" stroke-dasharray="1 9" stroke-linecap="round"/><text x="86" y="200" font-size="12" font-weight="700" fill="#0A0A0A">Park</text><circle class="lm-ring" cx="97" cy="196" r="50"/></g>
-        <g id="lm-bahnhof"><rect x="146" y="12" width="92" height="54" rx="10" fill="#014CFF"/><text x="192" y="44" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Bahnhof</text><circle class="lm-ring" cx="192" cy="39" r="40"/></g>
-        <g id="lm-markt"><rect x="264" y="12" width="84" height="54" rx="10" fill="#0A0A0A"/><text x="306" y="44" text-anchor="middle" font-size="13" font-weight="700" fill="#B4EC5C">Supermarkt</text><circle class="lm-ring" cx="306" cy="39" r="36"/></g>
-        <g id="lm-ampel"><rect x="194" y="300" width="12" height="28" rx="4" fill="#0A0A0A"/><circle cx="200" cy="307" r="3" fill="#FF5A4E"/><circle cx="200" cy="314" r="3" fill="#FFD23F"/><circle cx="200" cy="321" r="3" fill="#B4EC5C"/><text x="212" y="318" font-size="11" font-weight="600" fill="#0A0A0A">Ampel</text><circle class="lm-ring" cx="186" cy="326" r="22"/></g>
+        <g id="lm-bahnhof"><rect x="146" y="12" width="92" height="54" rx="10" fill="#014CFF"/><text x="192" y="44" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Station</text><circle class="lm-ring" cx="192" cy="39" r="40"/></g>
+        <g id="lm-markt"><rect x="252" y="12" width="100" height="54" rx="10" fill="#0A0A0A"/><text x="302" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#B4EC5C">Supermarket</text><circle class="lm-ring" cx="302" cy="39" r="38"/></g>
+        <g id="lm-ampel"><rect x="194" y="300" width="12" height="28" rx="4" fill="#0A0A0A"/><circle cx="200" cy="307" r="3" fill="#FF5A4E"/><circle cx="200" cy="314" r="3" fill="#FFD23F"/><circle cx="200" cy="321" r="3" fill="#B4EC5C"/><text x="212" y="318" font-size="11" font-weight="600" fill="#0A0A0A">Lights</text><circle class="lm-ring" cx="186" cy="326" r="22"/></g>
         <g class="snum"><circle cx="120" cy="352" r="11" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="2"/><text x="120" y="356.5" text-anchor="middle" font-size="12" font-weight="800">1</text></g>
         <g class="snum"><circle cx="60" cy="352" r="11" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="2"/><text x="60" y="356.5" text-anchor="middle" font-size="12" font-weight="800">2</text></g>
         <path id="ghost" fill="none" stroke="#014CFF" stroke-opacity=".22" stroke-width="5" stroke-dasharray="2 8" stroke-linecap="round" stroke-linejoin="round"/>
         <path id="rpath" fill="none" stroke="#014CFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-        <g id="start"><rect x="126" y="436" width="108" height="20" rx="10" fill="#0A0A0A"/><text x="180" y="450" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Sie sind hier</text></g>
+        <g id="start"><rect x="126" y="436" width="108" height="20" rx="10" fill="#0A0A0A"/><text x="180" y="450" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">You are here</text></g>
         <g id="walker" transform="translate(180 440)"><circle r="12" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="3"/><path id="warrow" d="M0 -6L5 4H-5Z" fill="#0A0A0A"/></g>
       </svg>
     </div>
     <div class="box" style="background:var(--paper)">
       <div class="now" id="now">
         <span class="count" id="rcount">СТАРТ · ШАГ 0 / 6</span>
-        <div class="de-row"><p class="de" id="rde">Entschuldigung, wie komme ich zum Bahnhof?</p><button class="say" id="rsay" data-say="Entschuldigung, wie komme ich zum Bahnhof?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+        <div class="de-row"><p class="de" id="rde" lang="en">Excuse me, how do I get to the station?</p><button class="say" id="rsay" data-say="Excuse me, how do I get to the station?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
         <p class="ru" id="rru">Извините, как пройти к вокзалу?</p>
         <p class="note" id="rnote">Это вы. Вы молодец. Вы спросили целым предложением. Дальше — ответ прохожего.</p>
       </div>
@@ -940,32 +973,32 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="help-h">Если не понял<span class="dot"></span></h2>
-    <p>Немцы объясняют быстро. Это нормально. Ненормально — кивнуть и пойти направо. Проверено.</p>
+    <p>Объясняют быстро. Это нормально. Ненормально — кивнуть и свернуть не туда. Проверено.</p>
   </div>
   <div class="help-grid">
-    <div class="chat" id="chat">
-      <div class="chat-head"><b>Как это звучит вживую</b><button class="btn blue sm" id="creplay"><svg aria-hidden="true"><use href="#i-redo"/></svg>Проиграть</button></div>
-      <div class="msg them fast">Da vorne links, dann die dritte rechts, am Kreisverkehr geradeaus und dann…<small>прохожий, 140 слов в минуту</small></div>
-      <div class="msg me">Entschuldigung, wie bitte?</div>
-      <div class="msg them fast">Da vorne links, dann die dritte rechts, am Kreisverkehr…<small>то же самое. С той же скоростью.</small></div>
-      <div class="msg me">Etwas langsamer, bitte.</div>
-      <div class="msg them">Links. Dann. Die dritte. Rechts.<small>вот теперь понятно</small></div>
-      <div class="msg me">Können Sie mir das auf der Karte zeigen?</div>
-      <div class="msg them">Klar! Hier. Zehn Minuten zu Fuß.</div>
-      <div class="msg me">Vielen Dank!</div>
+    <div class="chat" id="chat" lang="en">
+      <div class="chat-head"><b lang="ru">Как это звучит вживую</b><button class="btn blue sm" id="creplay" lang="ru"><svg aria-hidden="true"><use href="#i-redo"/></svg>Проиграть</button></div>
+      <div class="msg them fast">Okay, straight, then left, then the third right, at the roundabout go straight and then…<small lang="ru">прохожий, 140 слов в минуту</small></div>
+      <div class="msg me">Sorry, could you say that again?</div>
+      <div class="msg them fast">Left, then the third right, at the roundabout…<small lang="ru">то же самое. С той же скоростью.</small></div>
+      <div class="msg me">A bit slower, please.</div>
+      <div class="msg them">Left. Then. The third. Right.<small lang="ru">вот теперь понятно</small></div>
+      <div class="msg me">Could you show me on the map?</div>
+      <div class="msg them">Sure! Here. Ten minutes on foot.</div>
+      <div class="msg me">Thanks a lot!</div>
     </div>
     <div class="phr">
       <h3>Вы не поняли</h3>
-      <div class="pcard"><div><div class="de">Wie bitte?</div><div class="ru">Простите, что?</div></div><button class="say" data-say="Wie bitte?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <div class="pcard"><div><div class="de">Können Sie das bitte wiederholen?</div><div class="ru">Повторите, пожалуйста.</div></div><button class="say" data-say="Können Sie das bitte wiederholen?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <div class="pcard"><div><div class="de">Etwas langsamer, bitte.</div><div class="ru">Чуть помедленнее, пожалуйста.</div></div><button class="say" data-say="Etwas langsamer, bitte." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <div class="pcard"><div><div class="de">Können Sie mir das auf der Karte zeigen?</div><div class="ru">Покажете на карте?</div></div><button class="say" data-say="Können Sie mir das auf der Karte zeigen?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <div class="pcard"><div><div class="de" lang="en">Sorry?</div><div class="ru">Простите, что?</div></div><button class="say" data-say="Sorry?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <div class="pcard"><div><div class="de" lang="en">Could you say that again, please?</div><div class="ru">Повторите, пожалуйста.</div></div><button class="say" data-say="Could you say that again, please?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <div class="pcard"><div><div class="de" lang="en">Could you speak a bit more slowly, please?</div><div class="ru">Чуть помедленнее, пожалуйста.</div></div><button class="say" data-say="Could you speak a bit more slowly, please?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <div class="pcard"><div><div class="de" lang="en">Could you show me on the map?</div><div class="ru">Покажете на карте?</div></div><button class="say" data-say="Could you show me on the map?" aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
       <h3>Спрашивают вас</h3>
-      <div class="pcard"><div><div class="de">Tut mir leid, ich bin nicht von hier.</div><div class="ru">Извините, я не местный.</div></div><button class="say" data-say="Tut mir leid, ich bin nicht von hier." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <div class="pcard"><div><div class="de">Das ist ganz in der Nähe.</div><div class="ru">Это совсем рядом.</div></div><button class="say" data-say="Das ist ganz in der Nähe." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <div class="pcard"><div><div class="de">Etwa fünf Minuten zu Fuß.</div><div class="ru">Минут пять пешком.</div></div><button class="say" data-say="Etwa fünf Minuten zu Fuß." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <div class="pcard"><div><div class="de">Nehmen Sie am besten den Bus Nummer 12.</div><div class="ru">Лучше садитесь на 12-й автобус.</div></div><button class="say" data-say="Nehmen Sie am besten den Bus Nummer zwölf." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
-      <p class="dan">Переспросить — не стыдно. Немцы переспрашивают друг друга постоянно. Стыдно — кивать две минуты, а потом стоять на вокзале и смотреть, как уезжает твой поезд.</p>
+      <div class="pcard"><div><div class="de" lang="en">Sorry, I'm not from around here.</div><div class="ru">Извините, я не местный.</div></div><button class="say" data-say="Sorry, I'm not from around here." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <div class="pcard"><div><div class="de" lang="en">It's just around the corner.</div><div class="ru">Это прямо за углом.</div></div><button class="say" data-say="It's just around the corner." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <div class="pcard"><div><div class="de" lang="en">It's about five minutes' walk.</div><div class="ru">Минут пять пешком.</div></div><button class="say" data-say="It's about five minutes' walk." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <div class="pcard"><div><div class="de" lang="en">You'd better take the number 12 bus.</div><div class="ru">Лучше садитесь на 12-й автобус.</div></div><button class="say" data-say="You'd better take the number twelve bus." aria-label="Послушать"><svg><use href="#i-sound"/></svg></button></div>
+      <p class="dan">Переспросить — не стыдно. Носители переспрашивают друг друга постоянно. Стыдно — кивать две минуты, а потом стоять на вокзале и смотреть, как уезжает твой поезд.</p>
     </div>
   </div>
 </section>
@@ -975,15 +1008,15 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="quiz-h">Проверь себя<span class="dot"></span></h2>
-    <p>Шесть вопросов. После каждого — разбор: почему так, а не иначе. Как на платформе.</p>
+    <p>Шесть вопросов. После каждого — разбор: почему так, а не иначе. Как в курсе.</p>
   </div>
   <div class="quiz-grid">
     <div class="box" id="qbox" aria-live="polite"></div>
     <div class="builder">
       <h3>Соберите фразу</h3>
-      <p class="ru">«Сверните на светофоре налево». Нажимайте на слова по порядку.</p>
-      <div class="slot" id="slot" aria-label="Ваша фраза"></div>
-      <div class="pool" id="pool"></div>
+      <p class="ru">«Потом сверните налево на светофоре». Нажимайте на слова по порядку.</p>
+      <div class="slot" id="slot" lang="en" aria-label="Ваша фраза"></div>
+      <div class="pool" id="pool" lang="en"></div>
       <p class="bmsg" id="bmsg" aria-live="polite"></p>
       <div class="ctrl"><button class="btn lime sm" id="bcheck">Проверить</button><button class="btn ghost sm" id="breset">Сначала</button></div>
     </div>
@@ -999,37 +1032,37 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   </div>
   <div class="faq">
     <div class="faq-col">
-      <details class="fq" open><summary>Можно просто сказать «Bahnhof?» и всё?<span class="pm"></span></summary><p>Можно. Вас поймут. Но ответ будет таким же коротким: рукой. Хотите нормальный ответ — задайте нормальный вопрос: <b>Wie komme ich zum Bahnhof?</b> Пять слов. Сорок минут экономии.</p></details>
-      <details class="fq"><summary>Sie или du — как обращаться к прохожему?<span class="pm"></span></summary><p>К незнакомым взрослым — <b>Sie</b>. Всегда. du — детям, друзьям и в Берлине после двух ночи. Сомневаетесь — Sie. Никто еще не обиделся на Sie.</p></details>
-      <details class="fq"><summary>Чем zu отличается от nach?<span class="pm"></span></summary><p><b>nach</b> — города, страны и направления без артикля: nach Berlin, nach Hause, nach links. <b>zu</b> — места и люди: zum Bahnhof, zur Post, zum Arzt. «Nach Bahnhof» — ошибка. Частая. Я делал.</p></details>
-      <details class="fq"><summary>links abbiegen или nach links abbiegen?<span class="pm"></span></summary><p>Оба правильно. nach links — чуть подробнее. Смысл один: налево. Главное — не направо.</p></details>
+      <details class="fq" open><summary>Можно просто сказать «Station?» и всё?<span class="pm"></span></summary><p>Можно. Вас поймут. Но ответ будет таким же коротким: рукой. Хотите нормальный ответ — задайте нормальный вопрос: <b lang="en">How do I get to the station?</b> Семь слов. Сорок минут экономии.</p></details>
+      <details class="fq"><summary>Excuse me или Sorry?<span class="pm"></span></summary><p><b lang="en">Excuse me</b> — чтобы начать разговор с незнакомым. <b lang="en">Sorry</b> — если толкнули или не расслышали: <span lang="en">Sorry?</span> В Британии и разговор часто начинают с Sorry. Ошибкой не будет.</p></details>
+      <details class="fq"><summary>Чем to отличается от at?<span class="pm"></span></summary><p><b>to</b> — движение: <span lang="en">go to the station, get to the museum</span>. <b>at</b> — точка, где вы уже стоите: <span lang="en">at the station, at the lights</span>. «Get at the station» — ошибка. Частая. Я делал.</p></details>
+      <details class="fq"><summary>the station или a station?<span class="pm"></span></summary><p><b>the</b> — если понятно, какой: в городе он один или вы его уже упоминали. <span lang="en">The station, the post office.</span> <b>a</b> — если подойдет любой: <span lang="en">a pharmacy, a cash machine</span>.</p></details>
     </div>
     <div class="faq-col">
-      <details class="fq"><summary>Как спросить про транспорт?<span class="pm"></span></summary><p><b>Welcher Bus fährt zum Bahnhof?</b> — какой автобус идет до вокзала. <b>Wo ist die nächste Haltestelle?</b> — где ближайшая остановка. <b>Muss ich umsteigen?</b> — нужна пересадка?</p></details>
-      <details class="fq"><summary>gegenüber vom или gegenüber dem?<span class="pm"></span></summary><p>По правилу: <b>gegenüber dem Supermarkt</b>, это Dativ. В разговоре немцы часто говорят <b>gegenüber vom</b>. Оба варианта живые. Вас поймут в обоих случаях.</p></details>
-      <details class="fq"><summary>Что делать, если опять ничего не понял?<span class="pm"></span></summary><p>Открыть свою карту и спросить: <b>Hier?</b> Немцы любят показывать пальцем в чужой телефон. Это их тайная страсть. Если телефон сел — см. историю выше.</p></details>
-      <details class="fq"><summary>Какой это уровень?<span class="pm"></span></summary><p>A1–A2. Тема постоянно всплывает в разговорной части экзаменов. Попросят спросить дорогу или объяснить. Теперь сможете и то, и другое.</p></details>
+      <details class="fq"><summary>Как спросить про транспорт?<span class="pm"></span></summary><p><b lang="en">Which bus goes to the station?</b> — какой автобус идет до вокзала. <b lang="en">Where's the nearest bus stop?</b> — где ближайшая остановка. <b lang="en">Do I need to change?</b> — нужна пересадка?</p></details>
+      <details class="fq"><summary>Американцы говорят так же?<span class="pm"></span></summary><p>Почти. В Британии: <span lang="en">straight on, traffic lights, the underground</span>. В Америке: <span lang="en">straight ahead, stoplight, the subway</span>. И еще кварталы: <span lang="en">two blocks down</span> — через два квартала.</p></details>
+      <details class="fq"><summary>Что делать, если опять ничего не понял?<span class="pm"></span></summary><p>Открыть свою карту и спросить: <b lang="en">Here?</b> Люди любят показывать пальцем в чужой телефон. Если телефон сел — см. историю выше.</p></details>
+      <details class="fq"><summary>Какой это уровень?<span class="pm"></span></summary><p>A1–A2. Тема нужна в первой же поездке. Пригодится и в разговорной части экзамена, когда просят рассказать про свой город.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ================= STELLAS INTRO ================= -->
-<section class="panel" id="stellas" aria-labelledby="st-h">
+<!-- ================= COURSE INTRO ================= -->
+<section class="panel" id="course" aria-labelledby="st-h">
   <div class="intro">
     <div>
-      <div class="logo-row"><img src="media/logo.png" alt="" width="52" height="52"><span>Stellas</span></div>
-      <h2 id="st-h" class="lead" style="margin:0 0 22px">Этот урок — <em class="hl">кусочек</em>. Кусочек гайда «На улице, спросить дорогу». Гайд лежит на платформе. Таких гайдов там <em class="hl scrib io">340+<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 40 4, 90 19, 130 9 S 185 5, 197 12"/></svg></em>.</h2>
+      <div class="logo-row"><img src="media/d-logo.webp" alt="" width="52" height="52"><span>Dias English</span></div>
+      <h2 id="st-h" class="lead" style="margin:0 0 22px">Этот урок — <em class="hl">кусочек</em>. В курсе Dias English есть целые темы Orientation и Train station. А всего гайдов там <em class="hl scrib io">380+<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 40 4, 90 19, 130 9 S 185 5, 197 12"/></svg></em>.</h2>
       <div class="story-text">
-        <p>У меня был Duolingo. Duolingo у меня был 412 дней подряд. Сова мной гордилась. Сова присылала огонечки.</p>
-        <p>Потом у меня спросили дорогу. Меня. Австрийская бабушка. Я сказал Entschuldigung. И показал рукой.</p>
-        <p>Бабушка ушла туда, куда я показал.</p>
-        <p class="punch">Я до сих пор не знаю, дошла ли она. Сова тоже не знает.</p>
+        <p>Термини я тогда всё-таки нашел. А тот перекресток помню до сих пор.</p>
+        <p>В курсе каждая тема устроена так же: правило, примеры, упражнения. Уровни от A0 до C1, у каждого своя дорожная карта по неделям.</p>
+        <p class="punch">Карту курса найти проще, чем Термини. Она в Notion.</p>
       </div>
+      <div class="ctrl" style="margin-top:22px"><a class="btn blue" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Купить доступ · 30 € <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn ghost" href="#inside">Посмотреть, что внутри</a></div>
     </div>
     <figure class="shot" style="margin:0">
-      <img src="media/p7-work.webp" alt="Раздел лексики на платформе Stellas: «Повседневное общение и город», карточка «На улице, спросить дорогу»" width="1200" height="784" loading="lazy">
+      <img src="media/d-lexika.webp" alt="Раздел Lexika уровня A2–B1 в Notion: темы Hotel, Hospital, Orientation, Train station, Airport, Restaurant" width="1200" height="750" loading="lazy">
       <span class="spot" aria-hidden="true"></span>
-      <span class="spot-lbl">← этот урок</span>
+      <span class="spot-lbl">этот урок →</span>
     </figure>
   </div>
 </section>
@@ -1039,48 +1072,48 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="pain-h">Почему не выходит<span class="dot"></span></h2>
-    <p>Не потому что вы не способны. Потому что учите не там и не так. Пять причин. Узнаете хотя бы одну.</p>
+    <p>Дело не в способностях. Учите не там и не так. Пять причин. Узнаете хотя бы одну.</p>
   </div>
   <div class="pains">
     <article class="card">
       <span class="pill">Приложения</span>
-      <h3>412 дней в приложении. Ноль разговоров.</h3>
-      <p>Слова без ситуации не всплывают, когда нужно. Apfel вы знаете. Как спросить, где яблоки, — нет.</p>
-      <p class="fix"><b>На платформе:</b> лексика по ситуациям — улица, транспорт, больница, работа. Готовые фразы, диалоги и 7500+ слов с озвучкой и транскрипцией.</p>
+      <h3>Год в приложении. Ноль разговоров.</h3>
+      <p>Слова без ситуации не всплывают, когда нужно. Apple вы знаете. Как спросить, где тут супермаркет, — нет.</p>
+      <p class="fix"><b>В курсе:</b> Lexika по ситуациям — Orientation, Train station, Airport, Hotel, Restaurant. 170+ гайдов с озвучкой и проверкой от ИИ.</p>
       <div class="num">01.</div>
     </article>
     <article class="card">
       <span class="pill">Курсы</span>
       <h3>90 минут урока. Говорите вы четыре.</h3>
       <p>Группа из 15 человек. Созвон в неудобное время. Олег опять рассказывает про выходные.</p>
-      <p class="fix"><b>На платформе:</b> ваш темп и ваше время. Каждый гайд: объяснение, видео, упражнения и разбор ответов. Без Олега.</p>
+      <p class="fix"><b>В курсе:</b> ваш темп и ваше время. Карта рассчитана на 45–60 минут в день. Не успели — растяните этап на неделю.</p>
       <div class="num">02.</div>
     </article>
     <article class="card">
       <span class="pill">Учебники</span>
       <h3>Грамматику объясняют как налоговый кодекс.</h3>
       <p>Таблицы, исключения, сноски к исключениям. Закрыли книгу — забыли всё.</p>
-      <p class="fix"><b>На платформе:</b> 340+ гайдов от A0 до C1, объясненных так же, как этот урок. К гайдам есть интерактивные версии: озвучка, упражнения, проверка ИИ.</p>
+      <p class="fix"><b>В курсе:</b> 210+ гайдов по грамматике от A0 до C1. Коротко, с примерами и упражнениями к каждой теме.</p>
       <div class="num">03.</div>
     </article>
     <article class="card">
-      <span class="pill">U-Bahn</span>
-      <h3>В метро нет интернета. А время есть.</h3>
-      <p>Двадцать минут в U-Bahn. Приложение крутит загрузку. Вы смотрите в окно. В окне туннель.</p>
-      <p class="fix"><b>На платформе:</b> всё в Notion. Скачали приложение — занимаетесь оффлайн, с телефона или ноутбука.</p>
+      <span class="pill">План</span>
+      <h3>Учите всё подряд. Что дальше, непонятно.</h3>
+      <p>Сегодня видео про Present Perfect, завтра список фразовых глаголов, послезавтра снова Present Perfect.</p>
+      <p class="fix"><b>В курсе:</b> дорожная карта на каждый уровень. Этапы по неделям, чек-лист и тест в конце: больше 60% — идете дальше.</p>
       <div class="num">04.</div>
     </article>
     <article class="card">
-      <span class="pill">Экзамен</span>
-      <h3>Экзамен через три месяца. Материалы в сорока вкладках.</h3>
-      <p>Тут тест, там аудио, в третьем месте образец письма. Половину закладок вы уже не найдете.</p>
-      <p class="fix"><b>На платформе:</b> раздел «Экзамены» — Goethe, telc, DTZ, ÖSD, TestDaF. Плюс трекер прогресса, флеш-карты, фильмы, книги и подкасты, отсортированные по уровню.</p>
+      <span class="pill">Разговор</span>
+      <h3>Говорить не с кем.</h3>
+      <p>Репетитор дорогой, друзья заняты, с зеркалом вы уже всё обсудили.</p>
+      <p class="fix"><b>В курсе:</b> Gemini — ситуации для разговора с ИИ: магазин, касса, аптека, врач. Плюс трекер привычек и архив: 700+ книг, фильмов, аудио и экзаменов.</p>
       <div class="num">05.</div>
     </article>
   </div>
   <div class="money">
-    <p>Час с репетитором — 30–40 €. Платформа A0–C1 — <b>30 €</b>. Один раз. Навсегда. <s>Сова</s> Никто не расстроится, если вы пропустите день.</p>
-    <a class="btn blue" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Забрать за 30 € <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <p>Все уровни от A0 до C1 — <b>30 €</b>. Один раз. Подписки нет. Доступ навсегда.</p>
+    <a class="btn blue" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Купить за 30 € <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </div>
 </section>
 
@@ -1089,51 +1122,50 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="in-h">Что внутри<span class="dot"></span></h2>
-    <p>Настоящие записи экрана. Никаких макетов. Как выглядит, так и работает.</p>
+    <p>Настоящие скриншоты и запись экрана с ноутбука и телефона. Как выглядит, так и работает.</p>
   </div>
   <div class="bigstats">
-    <div class="stat"><b><span class="io" data-count="340">340</span>+</b><span>гайдов от A0 до C1</span></div>
-    <div class="stat"><b><span class="io" data-count="7500">7500</span>+</b><span>слов с озвучкой и транскрипцией</span></div>
-    <div class="stat"><b><span class="io" data-count="5">5</span></b><span>экзаменов: Goethe, telc, DTZ, ÖSD, TestDaF</span></div>
+    <div class="stat"><b><span class="io" data-count="210">210</span>+</b><span>гайдов по грамматике</span></div>
+    <div class="stat"><b><span class="io" data-count="170">170</span>+</b><span>гайдов Lexika с озвучкой</span></div>
+    <div class="stat"><b><span class="io" data-count="700">700</span>+</b><span>книг, фильмов, аудио и экзаменов</span></div>
   </div>
   <div class="showcase">
-    <div class="phone-v"><video src="media/v-app.mp4" poster="media/v-app.jpg" muted loop playsinline preload="metadata" aria-label="Запись экрана: словарь с артиклями и озвучкой на телефоне"></video></div>
+    <div class="phone-v"><img src="media/d-m-roadmap.webp" alt="Дорожная карта A0–A1 на телефоне: для кого уровень, итог и нагрузка" width="600" height="1200" loading="lazy"></div>
     <div>
-      <div class="frame"><video src="media/v-gemini.mp4" poster="media/v-gemini.jpg" muted loop playsinline preload="metadata" aria-label="Запись экрана: интерактивный гайд в Gemini"></video></div>
+      <div class="frame"><video src="media/d-desktop.mp4" poster="media/d-desktop.jpg" width="1100" height="688" muted loop playsinline preload="metadata" aria-label="Запись экрана: дорожная карта A0–A1 в Notion"></video></div>
       <div class="cap-row">
-        <p><b>Интерактивные гайды.</b> Словарь с озвучкой, фразы, диалоги, тест с разбором и чат с ИИ-собеседником. Пишете по-немецки — он отвечает в образе.</p>
-        <p><b>С телефона.</b> Артикли цветом, карточки с иконками, озвучка по нажатию. Пять минут в очереди — уже занятие.</p>
+        <p><b>Дорожная карта.</b> Запись экрана: листаю карту A0–A1. Для кого уровень, какой итог, сколько минут в день и этапы по неделям.</p>
+        <p><b>С телефона.</b> Всё лежит в Notion и открывается в приложении на телефоне и ноутбуке. Бесплатного Notion хватает.</p>
       </div>
     </div>
   </div>
   <div class="feat-grid">
-    <article class="fcard"><div class="media"><video src="media/v-lexika.mp4" poster="media/v-lexika.jpg" muted loop playsinline preload="none" aria-label="Запись экрана: лексика по темам"></video></div><div class="tagrow"><span class="pill">Лексика</span></div><h3>Темы из жизни</h3><p>Транспорт, деньги, профессия, «Узнать дорогу». С фото, фразами и упражнениями.</p></article>
-    <article class="fcard"><div class="media"><img src="media/p3-guide.webp" alt="Список грамматических гайдов" width="1200" height="784" loading="lazy"></div><div class="tagrow"><span class="pill">Грамматика</span></div><h3>Гайды по полочкам</h3><p>Объяснение как на канале, видео, упражнения и наш разбор ответов.</p></article>
-    <article class="fcard"><div class="media"><img src="media/p4-words.webp" alt="Карточки слов с кнопками озвучки" width="1200" height="565" loading="lazy"></div><div class="tagrow"><span class="pill">Слова</span></div><h3>Слова на слух</h3><p>Каждое слово можно послушать. Не просто список — реально на слух.</p></article>
-    <article class="fcard"><div class="media"><img src="media/p5-builder.webp" alt="Упражнение «Собери фразу»" width="1200" height="565" loading="lazy"></div><div class="tagrow"><span class="pill">Практика</span></div><h3>Собери фразу</h3><p>Как упражнение выше, только их больше. Ошибку подсветит, правильный вариант озвучит.</p></article>
-    <article class="fcard"><div class="media"><img src="media/p6-tracker.webp" alt="Трекер прогресса в Notion" width="1200" height="784" loading="lazy"></div><div class="tagrow"><span class="pill">Трекер</span></div><h3>Прогресс видно</h3><p>Ставите цель, отмечаете занятия, видите результат. Чтение, слушание, письмо — отдельно.</p></article>
-    <article class="fcard"><div class="media"><img src="media/p-exams.webp" alt="Раздел экзаменов: A1, A2, B1, B2, C1, Goethe" width="1400" height="876" loading="lazy"></div><div class="tagrow"><span class="pill">Экзамены</span></div><h3>К экзамену без паники</h3><p>Отдельные блоки по сертификатам. Всё в одном месте.</p></article>
+    <article class="fcard"><div class="media"><img src="media/d-lexika.webp" alt="Lexika A2–B1: темы с фотографиями" width="1200" height="750" loading="lazy"></div><div class="tagrow"><span class="pill">Lexika</span></div><h3>Темы из жизни</h3><p>Orientation, Train station, Airport, Hotel. Слова с картинками, озвучкой и проверкой от ИИ.</p></article>
+    <article class="fcard"><div class="media"><img src="media/d-exercises.webp" alt="Упражнения к теме Past Simple: сделай вопрос, найди ошибку, переведи" width="1100" height="687" loading="lazy"></div><div class="tagrow"><span class="pill">Грамматика</span></div><h3>Упражнения к каждой теме</h3><p>Сделай вопрос, найди ошибку, переведи. Как в этом уроке, только по всем темам.</p></article>
+    <article class="fcard"><div class="media"><img src="media/d-gemini.webp" alt="Раздел Gemini: ситуации В магазине, На кассе, В аптеке, В больнице" width="1100" height="687" loading="lazy"></div><div class="tagrow"><span class="pill">Gemini</span></div><h3>Разговор с ИИ</h3><p>Готовые ситуации: магазин, касса, возврат товара, аптека, больница.</p></article>
+    <article class="fcard"><div class="media"><img src="media/d-hub.webp" alt="Главная страница уровня B2–C1 в Notion" width="1100" height="688" loading="lazy"></div><div class="tagrow"><span class="pill">Уровень</span></div><h3>Главная уровня</h3><p>Навигация по разделам, подборка ресурсов и таймер.</p></article>
+    <article class="fcard"><div class="media"><img src="media/d-roadmap.webp" alt="Этапы дорожной карты A0–A1 с чек-листами" width="1100" height="688" loading="lazy"></div><div class="tagrow"><span class="pill">План</span></div><h3>Этапы по неделям</h3><p>Чек-лист на каждый этап. В конце тест: больше 60% — идете дальше.</p></article>
+    <article class="fcard"><div class="media"><img src="media/d-tracker.webp" alt="Трекер: таймер, заметки и диаграмма минут по навыкам" width="1100" height="687" loading="lazy"></div><div class="tagrow"><span class="pill">Трекер</span></div><h3>Прогресс видно</h3><p>Таймер, заметки и диаграмма: сколько минут ушло на грамматику, лексику и чтение.</p></article>
   </div>
 </section>
 
-<!-- ================= REVIEWS ================= -->
-<section class="band" id="reviews" aria-labelledby="rev-h">
-  <div class="sec-head">
-    <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
-    <h2 id="rev-h">Отзывы<span class="dot"></span></h2>
-    <p>Скриншоты из переписки. Без фотошопа. Мы бы и не смогли.</p>
-  </div>
-  <div class="rev-top">
-    <p>Листайте вбок →</p>
-    <div class="arrows"><button id="rvprev" aria-label="Предыдущий отзыв"><svg><use href="#i-left"/></svg></button><button id="rvnext" aria-label="Следующий отзыв"><svg><use href="#i-right"/></svg></button></div>
-  </div>
-  <div class="rev-track" id="rtrack">
-    <figure class="rev" style="margin:0"><img src="media/r6.webp" alt="Отзыв: удобно, что описаны и грамматика, и упражнения с видео, лексика объединена по темам" loading="lazy"><span>«Даже при наличии 5 минут остается полезным помощником»</span></figure>
-    <figure class="rev" style="margin:0"><img src="media/r5.webp" alt="Отзыв ученицы о скорости, результате и удовольствии от занятий" loading="lazy"><span>«И скорость, и результат, и удовольствие»</span></figure>
-    <figure class="rev" style="margin:0"><img src="media/r2.webp" alt="Отзыв: перебрала много ресурсов, проблема разговорной речи оставалась" loading="lazy"><span>«Перебрала много ресурсов, помимо интеграционных курсов»</span></figure>
-    <figure class="rev" style="margin:0"><img src="media/r1.webp" alt="Отзыв: уроки хорошо структурированы, материал подается последовательно" loading="lazy"><span>«Легко учиться и не теряться»</span></figure>
-    <figure class="rev" style="margin:0"><img src="media/r3.webp" alt="Отзыв: купила доступ год назад, платформа очень помогла" loading="lazy"><span>«Купила доступ год назад»</span></figure>
-    <figure class="rev" style="margin:0"><img src="media/r4.webp" alt="Отзыв: понравился раздел с видео и новыми словами на каждый день" loading="lazy"><span>«Очень удачное решение»</span></figure>
+<!-- ================= AUTHOR ================= -->
+<section class="band" id="author" aria-labelledby="au-h">
+  <div class="author">
+    <figure class="apics" style="margin:0">
+      <img class="a1" src="media/dias-colosseum.webp" alt="Диас у Колизея в Риме" width="1000" height="1333" loading="lazy">
+      <img class="a2" src="media/dias-study.webp" alt="Диас занимается у окна с книгой и ноутбуком" width="1200" height="900" loading="lazy">
+    </figure>
+    <div class="atext">
+      <h2 id="au-h">Кто собрал курс<span class="dot"></span></h2>
+      <blockquote>Я Диас. Вырос в ауле Казыгурт, учился в НИШ, сейчас учусь в Sapienza в Риме. IELTS — 7.5. Курс я собрал как карту, которой мне самому не хватало: что учить сегодня и что завтра.</blockquote>
+      <p>Всё лежит в Notion и открывается с телефона и ноутбука. Уровни идут по порядку, у каждого своя дорожная карта, гайды по темам и проверка в конце этапа.</p>
+      <div class="astats">
+        <div class="stat"><b>7.5</b><span>IELTS</span></div>
+        <div class="stat"><b>A0–C1</b><span>уровни в курсе</span></div>
+        <div class="stat"><b>30 €</b><span>один раз</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1142,61 +1174,58 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
   <div class="sec-head">
     <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
     <h2 id="pr-h">Цена<span class="dot"></span></h2>
-    <p>Один раз. Навсегда. Все обновления — бесплатно для тех, кто уже купил.</p>
+    <p>Один платеж открывает A0–A1, A2–B1 и B2–C1 навсегда. Если не знаете свой уровень, первый шаг на карте — тест.</p>
   </div>
   <div class="price-grid">
     <article class="plan">
-      <span class="pill lime" style="align-self:flex-start">С нуля</span>
-      <h3>A0–A2</h3><span class="lvl">Для тех, кто начинает или застрял на A2</span>
-      <div class="cost">20 €</div>
+      <span class="pill lime" style="align-self:flex-start">Для кого</span>
+      <h3>Кому подойдет</h3>
       <ul>
-        <li><svg><use href="#i-check"/></svg>Грамматика A0–A2 с видео и разбором упражнений</li>
-        <li><svg><use href="#i-check"/></svg>Лексика для жизни: улица, транспорт, магазин, врач</li>
-        <li><svg><use href="#i-check"/></svg>Слова с озвучкой и транскрипцией</li>
-        <li><svg><use href="#i-check"/></svg>Оффлайн в Notion</li>
+        <li><svg><use href="#i-check"/></svg>Школьникам перед НИШ и экзаменами</li>
+        <li><svg><use href="#i-check"/></svg>Тем, кто едет учиться или работать за границу</li>
+        <li><svg><use href="#i-check"/></svg>Тем, кто учил годами и всё еще молчит</li>
+        <li><svg><use href="#i-check"/></svg>Тем, кто начинает с нуля: на A0 первый шаг — тест на уровень</li>
       </ul>
-      <a class="btn blue" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Выбрать A0–A2</a>
     </article>
     <article class="plan feat">
-      <span class="pill lime" style="align-self:flex-start">Выгоднее всего</span>
-      <h3>A0–C1 целиком</h3><span class="lvl">Обе платформы. Вместо 40 €</span>
-      <div class="cost">30 €<s>40 €</s></div>
+      <span class="pill lime" style="align-self:flex-start">Все уровни</span>
+      <h3>Dias English A0–C1</h3><span class="lvl">A0–A1, A2–B1, B2–C1 · один платеж</span>
+      <div class="cost">30 €</div>
       <ul>
-        <li><svg><use href="#i-check"/></svg>340+ гайдов от A0 до C1</li>
-        <li><svg><use href="#i-check"/></svg>7500+ слов с озвучкой, флеш-карты, трекер</li>
-        <li><svg><use href="#i-check"/></svg>Экзамены: Goethe, telc, DTZ, ÖSD, TestDaF</li>
-        <li><svg><use href="#i-check"/></svg>Фильмы, книги, подкасты по уровням</li>
-        <li><svg><use href="#i-check"/></svg>В подарок: A0–A2 на украинском</li>
+        <li><svg><use href="#i-check"/></svg>Дорожные карты A0–A1, A2–B1, B2–C1</li>
+        <li><svg><use href="#i-check"/></svg>210+ гайдов по грамматике</li>
+        <li><svg><use href="#i-check"/></svg>Lexika: 170+ гайдов с озвучкой и проверкой от ИИ</li>
+        <li><svg><use href="#i-check"/></svg>Практика с ИИ в Gemini</li>
+        <li><svg><use href="#i-check"/></svg>Трекер привычек, календарь, таймер</li>
+        <li><svg><use href="#i-check"/></svg>Архив: 700+ книг, фильмов, аудио и экзаменов</li>
       </ul>
-      <a class="btn lime" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Забрать A0–C1 за 30 € <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn lime" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Купить доступ за 30 € <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </article>
     <article class="plan">
-      <span class="pill lime" style="align-self:flex-start">Уже в теме</span>
-      <h3>B1–C1</h3><span class="lvl">Для тех, кто идет к B2, C1 и экзаменам</span>
-      <div class="cost">20 €</div>
+      <span class="pill lime" style="align-self:flex-start">Как это работает</span>
+      <h3>Честно о формате</h3>
       <ul>
-        <li><svg><use href="#i-check"/></svg>Грамматика B1–C1 с разбором</li>
-        <li><svg><use href="#i-check"/></svg>Интерактивная лексика под темы TestDaF, Goethe C1, telc</li>
-        <li><svg><use href="#i-check"/></svg>Аутентичные тексты, диалоги, чат с ИИ</li>
-        <li><svg><use href="#i-check"/></svg>Оффлайн в Notion</li>
+        <li><svg><use href="#i-check"/></svg>Хватает бесплатного Notion, есть приложение для телефона и ноутбука</li>
+        <li><svg><use href="#i-check"/></svg>Карта рассчитана на 45–60 минут в день, 5 дней в неделю</li>
+        <li><svg><use href="#i-check"/></svg>Преподавателя нет. Это самостоятельный курс с понятным планом</li>
+        <li><svg><use href="#i-check"/></svg>Оплата по договору оферты, ссылка на него есть на главной уровня</li>
       </ul>
-      <a class="btn blue" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Выбрать B1–C1</a>
     </article>
   </div>
-  <p class="price-note">Цену планируем поднять после следующих обновлений. Кто купил раньше — получает всё новое бесплатно.</p>
+  <p class="price-note">Подписки нет. Платите один раз — и все уровни открыты навсегда.</p>
 </section>
 
 <!-- ================= CTA ================= -->
 <section class="panel white cta" id="go" aria-labelledby="go-h">
   <div class="bubbles" aria-hidden="true">
-    <span class="bub" style="--x:6%;--y:9%;--S:150px;--s:84px;--d:0s"><img src="media/c-street.webp" alt="" loading="lazy"></span>
+    <span class="bub" style="--x:6%;--y:9%;--S:150px;--s:84px;--d:0s"><img src="media/b-colosseum.webp" alt="" loading="lazy"></span>
     <span class="bub" style="--x:24%;--y:40%;--S:104px;--s:64px;--d:1.2s"><img src="media/c-bus.webp" alt="" loading="lazy"></span>
-    <span class="bub" style="--x:9%;--y:66%;--S:128px;--s:76px;--d:.6s"><img src="media/c-tor.webp" alt="" loading="lazy"></span>
+    <span class="bub" style="--x:9%;--y:66%;--S:128px;--s:76px;--d:.6s"><img src="media/b-rome-night.webp" alt="" loading="lazy"></span>
     <span class="bub" style="--x:36%;--y:76%;--S:84px;--s:58px;--d:2s"><img src="media/c-ticket.webp" alt="" loading="lazy"></span>
   </div>
   <h2 id="go-h">Готовы спросить дорогу<span class="q">?</span></h2>
-  <p>И понять ответ целиком, а не одно слово links. Этот урок — начало. Остальные 340+ — на платформе.</p>
-  <a class="btn blue" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Забрать платформу <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <p>И понять ответ целиком, а не одно слово left. Этот урок — начало. Остальные темы — в курсе Dias English.</p>
+  <a class="btn blue" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Купить доступ · 30 € <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
   <div class="bubbles bottom" aria-hidden="true">
     <span class="bub" style="--x:78%;--y:8%;--S:120px;--s:72px;--d:.9s"><img src="media/c-city.webp" alt="" loading="lazy"></span>
     <span class="bub" style="--x:64%;--y:36%;--S:92px;--s:60px;--d:1.6s"><img src="media/c-cafe.webp" alt="" loading="lazy"></span>
@@ -1209,42 +1238,33 @@ em.hl,.hl-b{font-style:normal;color:var(--blue)}
 <footer class="band" id="foot" style="padding-bottom:16px">
   <div class="foot-box">
     <div class="foot-top">
-      <nav aria-label="Разделы"><a href="#ask">Спросить</a><a href="#zum">zum / zur</a><a href="#route">Маршрут</a><a href="#quiz">Тест</a><a href="#faq">FAQ</a><a href="#price">Цена</a></nav>
-      <div class="soc">
-        <a href="https://t.me/stellas_d" target="_blank" rel="noopener" aria-label="Telegram-канал Stellas"><svg><use href="#i-tg"/></svg></a>
-        <a href="https://wa.me/message/D4YYEMPLIMNLA1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
-      </div>
+      <nav aria-label="Разделы"><a href="#ask">Спросить</a><a href="#zum">Вопрос в вопросе</a><a href="#route">Маршрут</a><a href="#quiz">Тест</a><a href="#faq">FAQ</a><a href="#price">Цена</a></nav>
+      <a class="btn lime sm" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Курс A0–C1 · 30 €</a>
     </div>
-    <p class="wordmark io" aria-label="Stellas"><span class="wm">Stellas</span><span class="dot"></span></p>
-    <p class="copy">© 2026 Stellas · Немецкий от A0 до C1 · Links — это налево</p>
+    <p class="wordmark io" aria-label="Dias English"><span class="wm">Dias English</span><span class="dot"></span></p>
+    <p class="copy">© 2026 Dias English · Английский от A0 до C1 · Second left — это вторая налево</p>
   </div>
 </footer>
 
 <section class="band thanks io" id="danke" aria-label="Спасибо">
-  <h2><span class="l">Danke</span> fürs Lesen</h2>
+  <h2 lang="en"><span class="l">Thanks</span> for reading</h2>
   <div class="post-wrap">
     <svg class="post" viewBox="0 0 320 430" aria-hidden="true">
       <ellipse cx="160" cy="420" rx="74" ry="9" fill="rgba(0,0,0,.2)"/>
       <rect x="152" y="40" width="16" height="382" rx="8" fill="#0A0A0A"/>
-      <g class="sign" style="transform-origin:160px 90px;animation:sway 7s ease-in-out infinite"><path d="M166 62H286L312 90L286 118H166Z" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="3"/><text x="182" y="98" font-size="23" font-weight="600" fill="#0A0A0A" font-family="Urbanist, system-ui, sans-serif">Stellas</text></g>
-      <g class="sign" style="transform-origin:160px 158px;animation:sway 7s ease-in-out .6s infinite"><path d="M154 130H34L8 158L34 186H154Z" fill="#fff" stroke="#0A0A0A" stroke-width="3"/><text x="140" y="166" text-anchor="end" font-size="23" font-weight="600" fill="#0A0A0A" font-family="Urbanist, system-ui, sans-serif">Bahnhof</text></g>
+      <g class="sign" style="transform-origin:160px 90px;animation:sway 7s ease-in-out infinite"><path d="M166 62H286L312 90L286 118H166Z" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="3"/><text x="182" y="98" font-size="23" font-weight="600" fill="#0A0A0A" font-family="Urbanist, system-ui, sans-serif">Dias</text></g>
+      <g class="sign" style="transform-origin:160px 158px;animation:sway 7s ease-in-out .6s infinite"><path d="M154 130H34L8 158L34 186H154Z" fill="#fff" stroke="#0A0A0A" stroke-width="3"/><text x="140" y="166" text-anchor="end" font-size="23" font-weight="600" fill="#0A0A0A" font-family="Urbanist, system-ui, sans-serif">Termini</text></g>
       <g class="sign" style="transform-origin:160px 226px;animation:sway 7s ease-in-out 1.2s infinite"><path d="M166 198H292L318 226L292 254H166Z" fill="#0A0A0A"/><text x="182" y="234" font-size="23" font-weight="600" fill="#B4EC5C" font-family="Urbanist, system-ui, sans-serif">A0 → C1</text></g>
       <circle cx="160" cy="38" r="15" fill="#B4EC5C" stroke="#0A0A0A" stroke-width="4"/>
     </svg>
   </div>
   <div class="thanks-side">
-    <p>Спросить дорогу вы теперь можете. <b>Выучить остальное</b> — на платформе. Вопросы — пишите в личку.</p>
-    <div class="contacts">
-      <a href="https://t.me/stellasdeutsch" target="_blank" rel="noopener"><span class="c"><svg><use href="#i-tg"/></svg></span>@stellasdeutsch</a>
-      <a href="https://wa.me/message/D4YYEMPLIMNLA1" target="_blank" rel="noopener"><span class="c"><svg><use href="#i-wa"/></svg></span>WhatsApp</a>
-    </div>
-    <a class="btn lime" style="justify-self:start" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Платформа A0–C1 · 30 € <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <p>Спросить дорогу вы теперь можете. <b>Выучить остальное</b> — в курсе Dias English: от A0 до C1, по дорожной карте.</p>
+    <a class="btn lime" style="justify-self:start" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Курс A0–C1 · 30 € <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </div>
 </section>
 
 </div>
-
-<a class="float-cta" id="fcta" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Платформа A0–C1 · 30 €<span class="go"><svg><use href="#i-arrow"/></svg></span></a>
 
 <script>
 (()=>{
@@ -1256,11 +1276,11 @@ const later=(fn,ms)=>{const t=setTimeout(()=>{timers.delete(t);fn()},ms);timers.
 /* ---------- speech ---------- */
 const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
 let deVoice=null;
-function pickVoice(){if(!synth)return;const vs=synth.getVoices();deVoice=vs.find(v=>/^de[-_]DE/i.test(v.lang)&&/google|anna|helena|katja|petra|markus|yannick/i.test(v.name))||vs.find(v=>/^de/i.test(v.lang))||null}
+function pickVoice(){if(!synth)return;const vs=synth.getVoices();deVoice=vs.find(v=>/^en[-_]GB/i.test(v.lang)&&/google|daniel|serena|kate|arthur|martha/i.test(v.name))||vs.find(v=>/^en[-_]GB/i.test(v.lang))||vs.find(v=>/^en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}
 if(synth){pickVoice();synth.addEventListener?.('voiceschanged',pickVoice)}else{document.documentElement.classList.add('no-tts')}
 function say(text,btn){
   if(!synth||!text)return;
-  try{synth.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='de-DE';if(deVoice)u.voice=deVoice;u.rate=.88;
+  try{synth.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=deVoice?deVoice.lang:'en-GB';if(deVoice)u.voice=deVoice;u.rate=.88;
     if(btn){btn.classList.add('talking');const off=()=>btn.classList.remove('talking');u.onend=off;u.onerror=off;setTimeout(off,8000)}
     synth.speak(u)}catch(e){}
 }
@@ -1276,66 +1296,82 @@ if('IntersectionObserver' in window){
   $$('video').forEach(v=>vio.observe(v));
 }else{$$('.io').forEach(el=>el.classList.add('in'))}
 
-/* ---------- zum / zur stepper ---------- */
-const Z={
-  m:{noun:'Bahnhof',nom:'der',dat:['de','m'],merge:true,out:'zum',caps:['der Bahnhof. Мужской род. Стоит спокойно, в Nominativ. Пока zu не пришел.','Пришел zu. zu требует Dativ. Всегда. der превращается в dem.','zu + dem = zum. Две буквы исчезли. Никто не заметил.']},
-  f:{noun:'Post',nom:'die',dat:['de','r'],merge:true,out:'zur',caps:['die Post. Женский род.','Dativ у женского рода — der. Да, der. Женский. Не спрашивайте, я тоже спрашивал.','zu + der = zur. Одна буква r. Вся разница.']},
-  n:{noun:'Rathaus',nom:'das',dat:['de','m'],merge:true,out:'zum',caps:['das Rathaus. Средний род.','В Dativ das тоже становится dem. Как мужской. Средний род вообще часто притворяется мужским.','zu + dem = zum. Опять zum.']},
-  p:{noun:'Toiletten',nom:'die',dat:['de','n'],merge:false,out:'zu den',caps:['die Toiletten. Множественное число. Самый важный вопрос в любом городе.','Dativ во множественном — den.','zu den Toiletten. Не склеивается. Никогда. Слова «zun» не существует.']}
+/* ---------- indirect question stepper ---------- */
+const QS={
+  m:{st:[[['wh','Where'],['v','is',1],['np','the station']],[['pre','Could you tell me'],['wh','where'],['v','is',2],['np','the station']],[['pre','Could you tell me'],['wh','where'],['np','the station'],['v','is',1]]],
+     caps:['Прямой вопрос: Where is the station? Глагол is стоит перед the station.','Добавили Could you tell me, а порядок оставили. Так звучит самая частая ошибка.','is уезжает в конец: where the station is. Как в обычном предложении: The station is there.']},
+  f:{st:[[['wh','Where'],['v','is',1],['np','the bus stop']],[['pre','Could you tell me'],['wh','where'],['v','is',2],['np','the bus stop']],[['pre','Could you tell me'],['wh','where'],['np','the bus stop'],['v','is',1]]],
+     caps:['Where is the bus stop? Обычный вопрос, is впереди.','Could you tell me where is the bus stop? Вас поймут, но это ошибка.','where the bus stop is. Сначала что, потом глагол.']},
+  p:{st:[[['wh','Where'],['v','are',1],['np','the toilets']],[['pre','Could you tell me'],['wh','where'],['v','are',2],['np','the toilets']],[['pre','Could you tell me'],['wh','where'],['np','the toilets'],['v','are',1]]],
+     caps:['Where are the toilets? Самый важный вопрос в любом городе.','Could you tell me where are the toilets? Порядок не поменяли. Ошибка.','are — тоже в конец: where the toilets are. Правило одно для is и are.']},
+  n:{st:[[['wh','When'],['aux','does',1],['np','the museum'],['v','open']],[['pre','Could you tell me'],['wh','when'],['aux','does',2],['np','the museum'],['v','open']],[['pre','Could you tell me'],['wh','when'],['np','the museum'],['v','opens',1]]],
+     caps:['When does the museum open? Здесь вопрос держится на does.','Could you tell me when does the museum open? does внутри вопроса лишний.','does исчезает, а его -s переходит к глаголу: when the museum opens.']}
 };
 let zk='m',zp=2;
-const zst=$('#zstage'),zart=$('.art',zst),zcap=$('#zcap'),zph=$$('.ph'),zsay=$('#zsay');
+const qst=$('#qstage'),zcap=$('#zcap'),zph=$$('.ph'),zsay=$('#zsay');
+const qtk=Object.fromEntries($$('.tk',qst).map(t=>[t.dataset.k,t]));
+const qPhrase=seq=>seq.map(x=>x[1]).join(' ')+'?';
 function zRender(anim){
-  const d=Z[zk];
-  $('.noun',zst).textContent=d.noun;
-  if(zp===0){zart.className='art';zart.innerHTML='<span class="a-full">'+d.nom+'</span>'}
-  else if(anim&&zp===1||!zart.querySelector('.a-drop')){zart.className='art dat';zart.innerHTML='<span class="a-drop">'+d.dat[0]+'</span><span class="a-keep">'+d.dat[1]+'</span>'}
-  else{zart.className='art dat'}
-  if(anim&&zp<2){void zart.offsetWidth;zart.classList.add('flip')}
-  zst.classList.toggle('merged',zp===2&&d.merge);
-  zst.classList.toggle('nomerge',zp===2&&!d.merge);
+  const d=QS[zk],seq=d.st[zp],first={};
+  if(anim&&!RM)Object.values(qtk).forEach(t=>{if(!t.classList.contains('gone'))first[t.dataset.k]=t.getBoundingClientRect()});
+  const on=new Set(seq.map(x=>x[0]));
+  seq.forEach(([k,txt,hl],i)=>{const t=qtk[k];t.textContent=txt+(i===seq.length-1?'?':'');t.style.order=i;t.classList.remove('gone');t.classList.toggle('v',hl===1);t.classList.toggle('bad',hl===2)});
+  Object.keys(qtk).forEach(k=>{if(!on.has(k))qtk[k].classList.add('gone')});
+  if(anim&&!RM){Object.values(qtk).forEach(t=>{const k=t.dataset.k;if(!on.has(k))return;const a=first[k];
+      if(!a){t.classList.remove('enter');void t.offsetWidth;t.classList.add('enter');return}
+      const b=t.getBoundingClientRect(),dx=a.left-b.left,dy=a.top-b.top;if(!dx&&!dy)return;
+      t.style.transition='none';t.style.transform='translate('+dx+'px,'+dy+'px)';void t.offsetWidth;
+      t.style.transition='transform .65s cubic-bezier(.3,1.25,.45,1),background .35s,color .35s,padding .35s';t.style.transform='';})}
   zcap.textContent=d.caps[zp];
   zph.forEach((p,i)=>p.classList.toggle('on',i<=zp));
-  const phrase='Wie komme ich '+(zp===2?d.out:(zp===1?'zu '+d.dat.join(''):'zu '+d.nom))+' '+d.noun+'?';
-  zsay.dataset.say=zp===2?phrase:'Wie komme ich '+d.out+' '+d.noun+'?';
+  zsay.dataset.say=qPhrase(d.st[2]);
 }
 function zClear(){timers.forEach(clearTimeout);timers.clear()}
-function zPlay(){zClear();zp=0;zRender(true);later(()=>{zp=1;zRender(true)},RM?0:1300);later(()=>{zp=2;zRender(true)},RM?0:2800)}
+function zPlay(){zClear();zp=0;zRender(true);later(()=>{zp=1;zRender(true)},RM?0:1500);later(()=>{zp=2;zRender(true)},RM?0:3300)}
 $$('.tab').forEach(t=>t.addEventListener('click',()=>{$$('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));zk=t.dataset.z;zPlay()}));
 $('#zplay').addEventListener('click',zPlay);
-$('#zprev').addEventListener('click',()=>{zClear();if(zp>0){zp--;zst.classList.remove('merged','nomerge');zRender(true)}});
+$('#zprev').addEventListener('click',()=>{zClear();if(zp>0){zp--;zRender(true)}});
 $('#znext').addEventListener('click',()=>{zClear();if(zp<2){zp++;zRender(true)}});
+zRender(false);
 
-/* ---------- zum / zur game ---------- */
-const G=[['die Apotheke','Apotheke','zur'],['der Supermarkt','Supermarkt','zum'],['das Krankenhaus','Krankenhaus','zum'],['die Bushaltestelle','Bushaltestelle','zur'],['der Marktplatz','Marktplatz','zum'],['das Kino','Kino','zum'],['die U-Bahn-Station','U-Bahn-Station','zur'],['die Bank','Bank','zur']];
+/* ---------- word order game ---------- */
+const G=[
+  {q:'Could you tell me where ___?',o:['the station is','is the station'],a:0,e:'Внутри вопроса порядок как в обычном предложении: the station is.'},
+  {q:'Do you know if ___ near here?',o:['is there a pharmacy','there is a pharmacy'],a:1,e:'После do you know if — обычный порядок: there is a pharmacy.'},
+  {q:'Could you tell me how ___ to the museum?',o:['I get','do I get'],a:0,e:'do уходит: how I get to the museum.'},
+  {q:'Do you know what time ___?',o:['the bus leaves','does the bus leave'],a:0,e:'does исчезает, -s переходит к глаголу: the bus leaves.'},
+  {q:'Can you tell me where ___?',o:['are the toilets','the toilets are'],a:1,e:'are — в конец: where the toilets are.'},
+  {q:'Do you know how far ___?',o:['it is','is it'],a:0,e:'how far it is. Глагол после подлежащего.'},
+  {q:'Could you tell me which bus ___ to Termini?',o:['goes','does go'],a:0,e:'which bus — это и есть подлежащее. Порядок и так прямой: which bus goes. does здесь лишний.'},
+  {q:"I'm not sure where ___.",o:['are we','we are'],a:1,e:"Это уже не вопрос, а утверждение: I'm not sure where we are."}
+];
 let gi=0,gs=0;
-const gq=$('#gq'),gh=$('#ghint'),gfb=$('#gfb'),gn=$('#gnext'),gsc=$('#gscore');
+const gq=$('#gq'),gh=$('#ghint'),gfb=$('#gfb'),gn=$('#gnext'),gsc=$('#gscore'),gopts=$$('.opt');
 function gRender(){
   gfb.textContent='';
-  if(gi>=G.length){gq.innerHTML=gs+' из '+G.length;gh.textContent=gs===G.length?'Идеально. Вы склеиваете быстрее немцев.':'Неплохо. Еще раз — и будет '+G.length+' из '+G.length+'.';$$('.opt').forEach(o=>o.hidden=true);gfb.textContent='';gn.hidden=false;gn.firstChild.textContent='Еще раз ';return}
-  const [full,noun]=G[gi];gq.innerHTML='Wie komme ich <span class="blank">___</span> '+noun+'?';gh.textContent='Подсказка: '+full;
-  $$('.opt').forEach(o=>{o.hidden=false;o.disabled=false;o.className='opt'});gn.hidden=true;gsc.textContent=gs+' / '+G.length;
+  if(gi>=G.length){gq.textContent=gs+' из '+G.length;gh.textContent=gs===G.length?'Идеально. Порядок слов как у носителя.':'Неплохо. Еще раз — и будет '+G.length+' из '+G.length+'.';gopts.forEach(o=>o.hidden=true);gn.hidden=false;gn.firstChild.textContent='Еще раз ';return}
+  const x=G[gi];gq.innerHTML=x.q.replace('___','<span class="blank">___</span>');gh.textContent='Выберите порядок слов';
+  gopts.forEach((o,i)=>{o.textContent=x.o[i];o.hidden=false;o.disabled=false;o.className='opt'});gn.hidden=true;gsc.textContent=gs+' / '+G.length;
 }
-$$('.opt').forEach(o=>o.addEventListener('click',()=>{
-  const [full,noun,ans]=G[gi],ok=o.dataset.a===ans;
-  $$('.opt').forEach(x=>{x.disabled=true;if(x.dataset.a===ans)x.classList.add('ok')});if(!ok)o.classList.add('bad');
+gopts.forEach((o,i)=>o.addEventListener('click',()=>{
+  const x=G[gi],ok=i===x.a;
+  gopts.forEach((y,j)=>{y.disabled=true;if(j===x.a)y.classList.add('ok')});if(!ok)o.classList.add('bad');
   if(ok){gs++;burstEl(o,28)}gsc.textContent=gs+' / '+G.length;
-  $('.blank',gq).textContent=ans;
-  const art=full.split(' ')[0],dat=art==='die'?'der':'dem';
-  gfb.textContent=(ok?'Да. ':'Нет. ')+full+' → Dativ: '+dat+' → zu + '+dat+' = '+ans+'.';
-  say('Wie komme ich '+ans+' '+noun+'?');
+  $('.blank',gq).textContent=x.o[x.a];
+  gfb.textContent=(ok?'Да. ':'Нет. ')+x.e;
+  say(x.q.replace('___',x.o[x.a]));
   gn.hidden=false;gn.firstChild.textContent=gi===G.length-1?'Итог ':'Дальше ';
 }));
 gn.addEventListener('click',()=>{if(gi>=G.length){gi=0;gs=0}else gi++;gRender()});
-gRender();gfb.textContent='Я сначала думал, zum и zur — это два разных слова. Как Zoom и Uber. Нет. Это zu, который съел артикль.';
+gRender();gfb.textContent='Сначала кто или что, потом глагол. Так после could you tell me, do you know и I\'m not sure.';
 
 /* ---------- abbiegen FLIP stepper ---------- */
 const F=[
-  {seq:[['ab','ab',1],['verb','biegen',0]],glue:1,cap:'abbiegen. Сворачивать. Одно слово. Пока.'},
-  {seq:[['ab','ab',1],['verb','biegen',1]],cap:'ab — отделяемая приставка. Она отваливается при первой же возможности.'},
-  {seq:[['verb','Biegen',1],['sie','Sie',0],['ab','ab.',1]],cap:'Глагол идет вперед, Sie сразу за ним. ab улетает в самый конец. Как я из универа — со второго курса.'},
-  {seq:[['verb','Biegen',1],['sie','Sie',0],['where','an der Ampel',0],['dir','links',0],['ab','ab.',1]],cap:'Между глаголом и ab — всё остальное: где и куда. Готово. Вы только что объяснили дорогу.'},
-  {seq:[['verb','Bieg',1],['where','an der Ampel',0],['dir','links',0],['ab','ab.',1]],cap:'Своим — без Sie и без -en: Bieg. ab всё равно в конце. От ab не убежишь.'}
+  {seq:[['to','to',0],['verb','turn',1]],cap:'to turn — поворачивать. Так глагол стоит в словаре.'},
+  {seq:[['verb','Turn.',1]],cap:'Убираем to — и это уже просьба. Без you. Коротко и вежливо, если сказать спокойно.'},
+  {seq:[['verb','Turn',1],['dir','left.',0]],cap:'Куда — сразу за глаголом. Turn left.'},
+  {seq:[['verb','Turn',1],['dir','left',0],['where','at the lights.',0]],cap:'Где — после куда. Готово. Вы только что объяснили дорогу.'},
+  {seq:[['then','Then',1],['verb','turn',1],['dir','left',0],['where','at the lights.',0]],cap:'Then — в начало. Любой маршрут — это цепочка: go… then turn… then take…'}
 ];
 let fi=3;
 const fst=$('#fstage'),fcap=$('#fcap'),fcount=$('#fcount'),fsay=$('#fsay');
@@ -1345,7 +1381,7 @@ function fRender(anim){
   if(anim&&!RM)Object.values(tk).forEach(t=>{if(!t.classList.contains('gone'))first[t.dataset.k]=t.getBoundingClientRect()});
   const on=new Set(s.seq.map(x=>x[0]));
   s.seq.forEach(([k,txt,hl],i)=>{const t=tk[k];t.textContent=txt;t.style.order=i;t.classList.remove('gone');
-    t.classList.toggle('v',k==='verb'&&!!hl);t.classList.toggle('pre',k==='ab'&&!!hl&&!s.glue)});
+    t.classList.toggle('v',k==='verb'&&!!hl);t.classList.toggle('pre',k==='then'&&!!hl)});
   Object.keys(tk).forEach(k=>{if(!on.has(k))tk[k].classList.add('gone')});
   fst.classList.toggle('glue',!!s.glue);
   if(anim&&!RM){Object.values(tk).forEach(t=>{const k=t.dataset.k;if(!on.has(k))return;const a=first[k];
@@ -1354,8 +1390,9 @@ function fRender(anim){
       t.style.transition='none';t.style.transform='translate('+dx+'px,'+dy+'px)';void t.offsetWidth;
       t.style.transition='transform .65s cubic-bezier(.3,1.25,.45,1),background .35s,color .35s,padding .35s';t.style.transform='';})}
   fcap.textContent=s.cap;fcount.textContent='ШАГ '+(fi+1)+' / '+F.length;
-  fsay.dataset.say=s.seq.map(x=>x[1]).join(' ').replace(/^ab biegen$/,'abbiegen');
+  fsay.dataset.say=s.seq.map(x=>x[1]).join(' ');
 }
+fRender(false);
 $('#fprev').addEventListener('click',()=>{if(fi>0){fi--;fRender(true)}});
 $('#fnext').addEventListener('click',()=>{if(fi<F.length-1){fi++;fRender(true)}});
 let fT=[];
@@ -1374,13 +1411,13 @@ const END=[0,1,2,4,6,8,9];
 const cum=[0];for(let i=1;i<P.length;i++)cum.push(cum[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));
 const total=cum[cum.length-1];
 const R=[
-  {de:'Entschuldigung, wie komme ich <mark>zum</mark> Bahnhof?',say:'Entschuldigung, wie komme ich zum Bahnhof?',ru:'Извините, как пройти к вокзалу?',note:'Это вы. Вы молодец. Вы спросили целым предложением. Дальше — ответ прохожего.',hl:[],short:'Вопрос'},
-  {de:'Gehen Sie hier <mark>geradeaus</mark> bis zur Ampel.',say:'Gehen Sie hier geradeaus bis zur Ampel.',ru:'Идите прямо до светофора.',note:'bis zur — до. zu + der Ampel = zur. Вы это уже умеете.',hl:['lm-ampel'],short:'Прямо до светофора'},
-  {de:'An der Ampel biegen Sie <mark>links</mark> ab.',say:'An der Ampel biegen Sie links ab.',ru:'На светофоре сверните налево.',note:'Links. Налево. Не направо. Я проверял. Дважды.',hl:['lm-ampel'],short:'На светофоре налево'},
-  {de:'Dann nehmen Sie die <mark>zweite</mark> Straße rechts.',say:'Dann nehmen Sie die zweite Straße rechts.',ru:'Потом вторая улица направо.',note:'Первую пропускаете. Считайте. Можно вслух — немцы привыкли.',hl:[],nums:1,short:'Вторая улица направо'},
-  {de:'Gehen Sie <mark>durch den Park</mark>.',say:'Gehen Sie durch den Park.',ru:'Идите через парк.',note:'durch + Akkusativ. Сквозь парк, а не вокруг. Такса одобряет.',hl:['lm-park'],short:'Через парк'},
-  {de:'Dann gehen Sie <mark>über die Brücke</mark>.',say:'Dann gehen Sie über die Brücke.',ru:'Потом через мост.',note:'über — поверх. Над рекой, а не в ней.',hl:['lm-bridge'],short:'Через мост'},
-  {de:'Der Bahnhof ist auf der <mark>linken</mark> Seite, gegenüber vom Supermarkt.',say:'Der Bahnhof ist auf der linken Seite, gegenüber vom Supermarkt.',ru:'Вокзал будет слева, напротив супермаркета.',note:'Всё. Вы дошли. Поезд, в отличие от меня, вы успеете.',hl:['lm-bahnhof','lm-markt'],short:'Вокзал слева'}
+  {de:'Excuse me, how do I get <mark>to</mark> the station?',say:'Excuse me, how do I get to the station?',ru:'Извините, как пройти к вокзалу?',note:'Это вы. Вы молодец. Вы спросили целым предложением. Дальше — ответ прохожего.',hl:[],short:'Вопрос'},
+  {de:'Go <mark>straight on</mark> as far as the traffic lights.',say:'Go straight on as far as the traffic lights.',ru:'Идите прямо до светофора.',note:'as far as — до. Дальше светофора не надо.',hl:['lm-ampel'],short:'Прямо до светофора'},
+  {de:'At the lights, turn <mark>left</mark>.',say:'At the lights, turn left.',ru:'На светофоре сверните налево.',note:'Left. Налево. Не направо. Я проверял. Дважды.',hl:['lm-ampel'],short:'На светофоре налево'},
+  {de:'Then take the <mark>second</mark> right.',say:'Then take the second right.',ru:'Потом вторая улица направо.',note:'Первую пропускаете. Считайте. Можно вслух. Я в Риме не посчитал.',hl:[],nums:1,short:'Вторая улица направо'},
+  {de:'Walk <mark>through the park</mark>.',say:'Walk through the park.',ru:'Идите через парк.',note:'through — сквозь. Через парк, а не вокруг.',hl:['lm-park'],short:'Через парк'},
+  {de:'Then go <mark>over the bridge</mark>.',say:'Then go over the bridge.',ru:'Потом через мост.',note:'over — поверх. Над рекой, а не в ней.',hl:['lm-bridge'],short:'Через мост'},
+  {de:'The station is <mark>on the left</mark>, opposite the supermarket.',say:'The station is on the left, opposite the supermarket.',ru:'Вокзал будет слева, напротив супермаркета.',note:'Всё. Вы дошли. Свой поезд вы, в отличие от меня, успеете.',hl:['lm-bahnhof','lm-markt'],short:'Вокзал слева'}
 ];
 const map=$('#map'),rp=$('#rpath'),walker=$('#walker'),warrow=$('#warrow');
 const d='M'+P.map(p=>p.join(' ')).join(' L');
@@ -1428,16 +1465,16 @@ $('#creplay').addEventListener('click',()=>{
 
 /* ---------- quiz ---------- */
 const Q=[
-  {q:'Wie komme ich ___ Post?',o:['zum','zur','zu die'],a:1,e:'die Post → Dativ: der Post → zu + der = zur. «zu die» не бывает: после zu всегда Dativ.'},
-  {q:'«Biegen Sie links ab». Куда поворачиваем?',o:['Налево','Направо','Прямо'],a:0,e:'links — налево. Если вы ответили «направо», мы с вами из одной истории. Добро пожаловать.'},
-  {q:'Какой порядок слов правильный?',o:['Abbiegen Sie links.','Biegen Sie links ab.','Sie biegen ab links.'],a:1,e:'Императив: глагол на первом месте, Sie сразу за ним, приставка ab — в самом конце.'},
-  {q:'Gehen Sie ___ den Park.',o:['an','durch','bei'],a:1,e:'durch — сквозь. Всегда с Akkusativ: durch den Park. Вы идете через парк, а не стоите у него.'},
-  {q:'Gibt es hier in der Nähe ___ Apotheke?',o:['die','eine','einen'],a:1,e:'Вы не знаете, есть ли она вообще. Значит, неопределенный артикль: eine Apotheke. einen — для мужского рода.'},
-  {q:'Вам объяснили слишком быстро. Что сказать?',o:['Ja, ja, danke.','Etwas langsamer, bitte.','Links?'],a:1,e:'Etwas langsamer, bitte — чуть помедленнее. «Ja, ja, danke» — это путь к вокзалу через сорок минут.'}
+  {q:'How do I get ___ the station?',o:['at','to','in'],a:1,e:'get to — добраться до. at — это когда вы уже на месте: at the station. Пока идете — to.'},
+  {q:'«Turn left at the lights». Куда поворачиваем?',o:['Налево','Направо','Прямо'],a:0,e:'left — налево. Если вы ответили «направо», мы с вами из одной истории. Добро пожаловать.'},
+  {q:'Какой вариант правильный?',o:['Could you tell me where is the station?','Could you tell me where the station is?','Could you tell me where the station?'],a:1,e:'Внутри вопроса порядок как в обычном предложении: where the station is. Без глагола нельзя совсем.'},
+  {q:'Walk ___ the park.',o:['at','through','on'],a:1,e:'through — сквозь. Вы идете через парк, а не стоите у него.'},
+  {q:'Is there ___ pharmacy near here?',o:['the','a','an'],a:1,e:'Вы не знаете, есть ли она вообще. Значит, a. an — перед гласным звуком: an hour, an exit.'},
+  {q:'Вам объяснили слишком быстро. Что сказать?',o:['Yes, yes, thanks.','Could you speak a bit more slowly, please?','Left?'],a:1,e:'Could you speak a bit more slowly — чуть помедленнее. «Yes, yes, thanks» — это путь к вокзалу через сорок минут.'}
 ];
 let qi=0,qs=0;const qbox=$('#qbox');
 function qRender(){
-  if(qi>=Q.length){if(qs===Q.length)setTimeout(()=>burst(innerWidth/2,innerHeight*.4,150),200);qbox.innerHTML='<div class="bar"><i style="width:100%"></i></div><div class="qend"><span class="qmeta">ИТОГ</span><div class="big">'+qs+' / '+Q.length+'</div><p class="qtext" style="font-size:22px">'+(qs===Q.length?'Чисто. Можно ехать на вокзал.':qs>=4?'Хорошо. Один раз переспросите — и дойдете.':'Ничего. Я в свое время набрал бы ноль.')+'</p><p class="card-note">На платформе такие упражнения есть к каждому гайду — с разбором, почему ответ правильный или нет.</p><div class="ctrl" style="margin-top:14px"><button class="btn blue sm" id="qagain">Пройти еще раз</button><a class="btn ghost sm" href="#stellas">Что за платформа?</a></div></div>';
+  if(qi>=Q.length){if(qs===Q.length)setTimeout(()=>burst(innerWidth/2,innerHeight*.4,150),200);qbox.innerHTML='<div class="bar"><i style="width:100%"></i></div><div class="qend"><span class="qmeta">ИТОГ</span><div class="big">'+qs+' / '+Q.length+'</div><p class="qtext" style="font-size:22px">'+(qs===Q.length?'Чисто. Можно ехать на Термини.':qs>=4?'Хорошо. Один раз переспросите — и дойдете.':'Ничего. Я в свое время набрал бы ноль.')+'</p><p class="card-note">В курсе Dias English упражнения есть к каждой теме грамматики.</p><div class="ctrl" style="margin-top:14px"><button class="btn blue sm" id="qagain">Пройти еще раз</button><a class="btn ghost sm" href="#course">Что за курс?</a></div></div>';
     $('#qagain').addEventListener('click',()=>{qi=0;qs=0;qRender()});return}
   const x=Q[qi];
   qbox.innerHTML='<div class="bar"><i style="width:'+(qi/Q.length*100)+'%"></i></div><span class="qmeta">ВОПРОС '+(qi+1)+' / '+Q.length+'</span><p class="qtext">'+x.q+'</p><div class="qopts">'+x.o.map((o,i)=>'<button class="qopt" data-i="'+i+'">'+o+'</button>').join('')+'</div><div id="qexp"></div>';
@@ -1452,23 +1489,18 @@ function qRender(){
 qRender();
 
 /* ---------- sentence builder ---------- */
-const TARGET='Biegen Sie an der Ampel links ab.';
-const WORDS=['links','ab.','Sie','an der Ampel','Biegen'];
+const TARGET='Then turn left at the traffic lights.';
+const WORDS=['left','at the traffic lights.','turn','Then'];
 const slot=$('#slot'),pool=$('#pool'),bmsg=$('#bmsg');
 function bReset(){slot.innerHTML='';pool.innerHTML='';slot.classList.remove('win','nope');bmsg.textContent='';
   WORDS.forEach(w=>{const c=document.createElement('button');c.className='chip';c.textContent=w;c.addEventListener('click',()=>{slot.classList.remove('win','nope');bmsg.textContent='';(c.parentNode===pool?slot:pool).appendChild(c)});pool.appendChild(c)})}
 $('#bcheck').addEventListener('click',()=>{
   const s=$$('.chip',slot).map(c=>c.textContent).join(' ');
-  if(pool.children.length){bmsg.textContent='Еще не все слова. Их пять.';return}
-  if(s===TARGET){slot.classList.add('win');bmsg.textContent='Да! Глагол впереди, ab в конце. Послушайте, как звучит.';say(TARGET);burstEl(slot,90)}
-  else{slot.classList.remove('nope');void slot.offsetWidth;slot.classList.add('nope');bmsg.textContent='Почти. Подсказка: глагол — первым, ab — последним.'}
+  if(pool.children.length){bmsg.textContent='Еще не все слова. Их четыре.';return}
+  if(s===TARGET){slot.classList.add('win');bmsg.textContent='Да! Then, глагол, куда, где. Послушайте, как звучит.';say(TARGET);burstEl(slot,90)}
+  else{slot.classList.remove('nope');void slot.offsetWidth;slot.classList.add('nope');bmsg.textContent='Почти. Подсказка: Then — первым, at the traffic lights — последним.'}
 });
 $('#breset').addEventListener('click',bReset);bReset();
-
-/* ---------- reviews ---------- */
-const rt=$('#rtrack');const rstep=()=>($('.rev',rt)?.getBoundingClientRect().width||300)+14;
-$('#rvprev').addEventListener('click',()=>rt.scrollBy({left:-rstep(),behavior:RM?'auto':'smooth'}));
-$('#rvnext').addEventListener('click',()=>rt.scrollBy({left:rstep(),behavior:RM?'auto':'smooth'}));
 
 /* ---------- confetti ---------- */
 let cv=null,ctx=null,parts=[],cRaf=0;
@@ -1503,7 +1535,7 @@ if(!RM&&'IntersectionObserver' in window)document.documentElement.classList.add(
 
 /* ---------- reveal on scroll ---------- */
 if(!RM&&'IntersectionObserver' in window){
-  const sel='.sec-head,.card,.dcard,.box,.fcard,.plan,.rev,.pcard,.fq,.case-card,.map-card,.chat,.phone-v,.frame,.shot,.money,.strip,.compass-card,.morning,.game,.builder,.fm,.stat,.story h2,.lead,.cta h2,.cta p,.foot-box,.thanks-side';
+  const sel='.sec-head,.card,.dcard,.box,.fcard,.plan,.rev,.pcard,.fq,.case-card,.map-card,.chat,.phone-v,.frame,.shot,.money,.strip,.compass-card,.morning,.game,.builder,.fm,.stat,.story h2,.lead,.cta h2,.cta p,.foot-box,.thanks-side,.apics,.atext';
   const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target)}}),{threshold:.12,rootMargin:'0px 0px -5% 0px'});
   $$(sel).forEach(el=>{if(el.closest('#top'))return;const sib=[...el.parentElement.children].filter(c=>c.matches(sel));el.style.setProperty('--i',Math.min(Math.max(0,sib.indexOf(el)),6));el.classList.add('rv');ro.observe(el)});
 }
@@ -1526,13 +1558,5 @@ if(!RM&&matchMedia('(pointer:fine)').matches){
   hw.addEventListener('pointerleave',()=>{hw.style.setProperty('--px',0);hw.style.setProperty('--py',0)});
 }
 
-/* ---------- floating CTA ---------- */
-const fcta=$('#fcta'),hero=$('#top');let block=0;
-if('IntersectionObserver' in window){
-  const bo=new IntersectionObserver(es=>es.forEach(en=>{en.target._v=en.isIntersecting;block=['price','go','foot','danke'].some(id=>document.getElementById(id)._v);upd()}),{threshold:0});
-  ['price','go','foot','danke'].forEach(id=>bo.observe(document.getElementById(id)));
-}
-function upd(){fcta.classList.toggle('show',scrollY>hero.offsetHeight*.9&&!block)}
-addEventListener('scroll',upd,{passive:true});upd();
 })();
 </script>
